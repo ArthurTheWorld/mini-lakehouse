@@ -10,8 +10,7 @@
 
 ## PARTE 0 — Contexto da entrevista (o farol)
 
-Você vai conversar com um gestor técnico da Stefanini (Brasil), vaga de **Engenheiro de Dados — estabilidade, manutenção e evolução de soluções de dados que suportam projetos de IA**. Não tem live coding confirmado, mas ~19% dos processos Stefanini têm teste prático leve (SQL/pseudo-código). Formato: "bate papo" técnico em profundidade.
-
+Você vai conversar com um gestor técnico 
 O gestor testa **profundidade** em 6 blocos + 12 trade-offs. Este projeto treina exatamente isso:
 
 | Bloco do roteiro | O que você precisa conseguir explicar |
@@ -23,7 +22,7 @@ O gestor testa **profundidade** em 6 blocos + 12 trade-offs. Este projeto treina
 | E. Tuning de Spark | data skew: 45→8 min via salting + reparticionar |
 | F. MLOps | MLflow, FastAPI, Evidently, CI/CD com gate `--min-f1` |
 
-Trade-offs que o gestor adora puxar: T1 batch×streaming · T2 ELT×ETL · T3 SparkSQL×PySpark · T4 por que 3 camadas · T5 lakehouse×warehouse · T6 full×incremental · T7 retreino agendado×drift · T8 serving online×batch · T9 cluster fixo×autoscale · T10 gold wide×star · T11 quando reprocessar · T12 NoSQL×relacional.
+Trade-offs : T1 batch×streaming · T2 ELT×ETL · T3 SparkSQL×PySpark · T4 por que 3 camadas · T5 lakehouse×warehouse · T6 full×incremental · T7 retreino agendado×drift · T8 serving online×batch · T9 cluster fixo×autoscale · T10 gold wide×star · T11 quando reprocessar · T12 NoSQL×relacional.
 
 ---
 
@@ -161,4 +160,3 @@ Depois de escrever: **ensaiar em voz alta, 1 entrada por dia**, falando só o **
 - [ ] 2 frases decoradas (âncora + T10 star/wide) e caso de 2 min ensaiado em voz alta
 - [ ] (opcional) `git init && commit` — vira portfólio pro GitHub
 
-Boa entrevista. O gabarito é decisão + critério, nunca decoreba.
