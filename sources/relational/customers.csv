@@ -1,0 +1,1201 @@
+customer_id,name,cpf,email,city,created_at
+1,Cliente 1,786579303,cliente1@example.com,Brasilia,2025-06-13
+2,Cliente 2,896233790,cliente2@example.com,Rio de Janeiro,2025-10-04
+3,Cliente 3,339670711,cliente3@example.com,Sao Paulo,2026-06-13
+4,Cliente 4,210053353,cliente4@example.com,Curitiba,2025-07-15
+5,Cliente 5,734036506,cliente5@example.com,Belo Horizonte,2025-06-17
+6,Cliente 6,131994523,cliente6@example.com,Brasilia,2025-09-20
+7,Cliente 7,349817734,cliente7@example.com,Curitiba,2026-04-05
+8,Cliente 8,128492780,cliente8@example.com,Curitiba,2025-09-10
+9,Cliente 9,868820204,cliente9@example.com,Curitiba,2026-01-01
+10,Cliente 10,336696312,cliente10@example.com,Belo Horizonte,2026-03-29
+11,Cliente 11,398704996,cliente11@example.com,Brasilia,2026-06-24
+12,Cliente 12,965241839,cliente12@example.com,Sao Paulo,2026-05-24
+13,Cliente 13,553778756,cliente13@example.com,Rio de Janeiro,2025-10-21
+14,Cliente 14,266944844,cliente14@example.com,Sao Paulo,2026-06-26
+15,Cliente 15,461415646,cliente15@example.com,Brasilia,2025-07-18
+16,Cliente 16,507943839,cliente16@example.com,Brasilia,2025-12-01
+17,Cliente 17,469319644,cliente17@example.com,Curitiba,2025-10-14
+18,Cliente 18,966647391,cliente18@example.com,Brasilia,2026-06-09
+19,Cliente 19,593303705,cliente19@example.com,Curitiba,2025-08-03
+20,Cliente 20,506448196,cliente20@example.com,Brasilia,2026-03-10
+21,Cliente 21,414797776,cliente21@example.com,Curitiba,2025-12-03
+22,Cliente 22,719927151,cliente22@example.com,Sao Paulo,2026-05-27
+23,Cliente 23,174684276,cliente23@example.com,Brasilia,2026-05-05
+24,Cliente 24,344703907,cliente24@example.com,Rio de Janeiro,2025-07-11
+25,Cliente 25,349957310,cliente25@example.com,Brasilia,2025-12-12
+26,Cliente 26,398471886,cliente26@example.com,Belo Horizonte,2026-04-22
+27,Cliente 27,995619255,cliente27@example.com,Rio de Janeiro,2025-08-23
+28,Cliente 28,497478786,cliente28@example.com,Rio de Janeiro,2025-09-16
+29,Cliente 29,819595113,cliente29@example.com,Rio de Janeiro,2026-05-26
+30,Cliente 30,833953718,cliente30@example.com,Brasilia,2026-04-08
+31,Cliente 31,781802744,cliente31@example.com,Sao Paulo,2026-03-01
+32,Cliente 32,882893941,cliente32@example.com,Sao Paulo,2025-08-23
+33,Cliente 33,596348124,cliente33@example.com,Belo Horizonte,2025-10-17
+34,Cliente 34,787194506,cliente34@example.com,Curitiba,2025-09-21
+35,Cliente 35,835098955,cliente35@example.com,Rio de Janeiro,2026-06-29
+36,Cliente 36,933223566,cliente36@example.com,Brasilia,2025-09-26
+37,Cliente 37,982403818,cliente37@example.com,Brasilia,2025-11-09
+38,Cliente 38,530747414,cliente38@example.com,Rio de Janeiro,2025-07-04
+39,Cliente 39,326541099,cliente39@example.com,Curitiba,2026-06-03
+40,Cliente 40,437882805,cliente40@example.com,Sao Paulo,2026-05-02
+41,Cliente 41,636045484,cliente41@example.com,Belo Horizonte,2026-04-26
+42,Cliente 42,592688426,cliente42@example.com,Sao Paulo,2025-10-14
+43,Cliente 43,249926919,cliente43@example.com,Sao Paulo,2026-06-17
+44,Cliente 44,702764446,cliente44@example.com,Curitiba,2025-10-13
+45,Cliente 45,902099969,cliente45@example.com,Curitiba,2026-01-06
+46,Cliente 46,726563708,cliente46@example.com,Belo Horizonte,2025-12-03
+47,Cliente 47,335493870,cliente47@example.com,Sao Paulo,2026-02-16
+48,Cliente 48,629908599,cliente48@example.com,Brasilia,2026-06-22
+49,Cliente 49,150590821,cliente49@example.com,Brasilia,2025-08-18
+50,Cliente 50,773715057,cliente50@example.com,Sao Paulo,2026-05-15
+51,Cliente 51,553290810,cliente51@example.com,Curitiba,2025-07-03
+52,Cliente 52,513140753,cliente52@example.com,Belo Horizonte,2026-04-02
+53,Cliente 53,602564736,cliente53@example.com,Curitiba,2025-10-07
+54,Cliente 54,694021782,cliente54@example.com,Brasilia,2026-05-15
+55,Cliente 55,873869166,cliente55@example.com,Brasilia,2026-05-16
+56,Cliente 56,676567501,cliente56@example.com,Rio de Janeiro,2026-06-29
+57,Cliente 57,788227492,cliente57@example.com,Rio de Janeiro,2025-07-28
+58,Cliente 58,415143362,cliente58@example.com,Belo Horizonte,2025-08-20
+59,Cliente 59,587182120,cliente59@example.com,Brasilia,2026-06-05
+60,Cliente 60,872751234,cliente60@example.com,Rio de Janeiro,2026-02-12
+61,Cliente 61,918150683,cliente61@example.com,Sao Paulo,2026-02-15
+62,Cliente 62,214257751,cliente62@example.com,Rio de Janeiro,2026-04-24
+63,Cliente 63,645098869,cliente63@example.com,Curitiba,2025-09-10
+64,Cliente 64,264109919,cliente64@example.com,Rio de Janeiro,2026-06-26
+65,Cliente 65,273461957,cliente65@example.com,Curitiba,2026-07-04
+66,Cliente 66,669462919,cliente66@example.com,Brasilia,2026-04-03
+67,Cliente 67,448059918,cliente67@example.com,Belo Horizonte,2025-06-10
+68,Cliente 68,220117054,cliente68@example.com,Rio de Janeiro,2025-11-05
+69,Cliente 69,357109965,cliente69@example.com,Brasilia,2025-10-02
+70,Cliente 70,709194872,cliente70@example.com,Brasilia,2025-07-14
+71,Cliente 71,885879795,cliente71@example.com,Belo Horizonte,2025-07-06
+72,Cliente 72,916690353,cliente72@example.com,Curitiba,2026-06-28
+73,Cliente 73,235034324,cliente73@example.com,Sao Paulo,2026-05-04
+74,Cliente 74,610330567,cliente74@example.com,Curitiba,2025-08-24
+75,Cliente 75,384602384,cliente75@example.com,Curitiba,2026-04-07
+76,Cliente 76,554340903,cliente76@example.com,Sao Paulo,2026-03-04
+77,Cliente 77,910959828,cliente77@example.com,Sao Paulo,2026-06-01
+78,Cliente 78,434702822,cliente78@example.com,Belo Horizonte,2026-05-10
+79,Cliente 79,797801251,cliente79@example.com,Rio de Janeiro,2026-01-11
+80,Cliente 80,655742829,cliente80@example.com,Belo Horizonte,2025-08-01
+81,Cliente 81,366186631,cliente81@example.com,Sao Paulo,2025-07-03
+82,Cliente 82,463016614,cliente82@example.com,Brasilia,2026-03-29
+83,Cliente 83,694768704,cliente83@example.com,Sao Paulo,2026-03-29
+84,Cliente 84,336456621,cliente84@example.com,Brasilia,2025-07-07
+85,Cliente 85,860038427,cliente85@example.com,Brasilia,2025-09-26
+86,Cliente 86,172370545,cliente86@example.com,Brasilia,2025-11-17
+87,Cliente 87,176082500,cliente87@example.com,Curitiba,2025-09-30
+88,Cliente 88,399012686,cliente88@example.com,Belo Horizonte,2025-09-18
+89,Cliente 89,678998028,cliente89@example.com,Sao Paulo,2026-06-06
+90,Cliente 90,713152854,cliente90@example.com,Curitiba,2026-01-29
+91,Cliente 91,360916298,cliente91@example.com,Belo Horizonte,2025-12-26
+92,Cliente 92,304451095,cliente92@example.com,Brasilia,2025-07-20
+93,Cliente 93,807577342,cliente93@example.com,Belo Horizonte,2025-11-29
+94,Cliente 94,554814084,cliente94@example.com,Belo Horizonte,2026-01-26
+95,Cliente 95,882839238,cliente95@example.com,Brasilia,2026-05-11
+96,Cliente 96,801642483,cliente96@example.com,Brasilia,2025-07-02
+97,Cliente 97,532311310,cliente97@example.com,Rio de Janeiro,2025-07-26
+98,Cliente 98,366992705,cliente98@example.com,Sao Paulo,2025-09-06
+99,Cliente 99,675832441,cliente99@example.com,Belo Horizonte,2025-08-11
+100,Cliente 100,552991960,cliente100@example.com,Sao Paulo,2025-10-21
+101,Cliente 101,596743109,cliente101@example.com,Sao Paulo,2025-07-09
+102,Cliente 102,575808013,cliente102@example.com,Curitiba,2025-07-21
+103,Cliente 103,154318806,cliente103@example.com,Curitiba,2025-06-08
+104,Cliente 104,200140141,cliente104@example.com,Sao Paulo,2025-08-25
+105,Cliente 105,536383774,cliente105@example.com,Belo Horizonte,2026-02-02
+106,Cliente 106,329509408,cliente106@example.com,Belo Horizonte,2025-07-01
+107,Cliente 107,276777762,cliente107@example.com,Belo Horizonte,2025-06-02
+108,Cliente 108,519212169,cliente108@example.com,Rio de Janeiro,2026-01-19
+109,Cliente 109,406284028,cliente109@example.com,Belo Horizonte,2026-05-23
+110,Cliente 110,884374109,cliente110@example.com,Curitiba,2026-05-05
+111,Cliente 111,871385010,cliente111@example.com,Belo Horizonte,2025-08-19
+112,Cliente 112,303901283,cliente112@example.com,Rio de Janeiro,2025-09-20
+113,Cliente 113,162795957,cliente113@example.com,Curitiba,2026-06-12
+114,Cliente 114,682177668,cliente114@example.com,Brasilia,2026-06-18
+115,Cliente 115,436730606,cliente115@example.com,Brasilia,2025-06-26
+116,Cliente 116,727255918,cliente116@example.com,Belo Horizonte,2026-02-13
+117,Cliente 117,670292350,cliente117@example.com,Sao Paulo,2025-06-30
+118,Cliente 118,645276696,cliente118@example.com,Brasilia,2025-09-04
+119,Cliente 119,173574218,cliente119@example.com,Curitiba,2025-07-05
+120,Cliente 120,825003955,cliente120@example.com,Sao Paulo,2025-12-24
+121,Cliente 121,228727266,cliente121@example.com,Curitiba,2025-10-05
+122,Cliente 122,721609600,cliente122@example.com,Curitiba,2025-06-21
+123,Cliente 123,765055833,cliente123@example.com,Brasilia,2026-01-01
+124,Cliente 124,805849060,cliente124@example.com,Curitiba,2026-03-17
+125,Cliente 125,661333669,cliente125@example.com,Rio de Janeiro,2025-10-12
+126,Cliente 126,319321646,cliente126@example.com,Rio de Janeiro,2025-10-01
+127,Cliente 127,385201412,cliente127@example.com,Belo Horizonte,2025-08-07
+128,Cliente 128,821221887,cliente128@example.com,Rio de Janeiro,2026-01-21
+129,Cliente 129,439492674,cliente129@example.com,Brasilia,2025-06-05
+130,Cliente 130,592080329,cliente130@example.com,Curitiba,2026-03-16
+131,Cliente 131,207354053,cliente131@example.com,Brasilia,2026-03-03
+132,Cliente 132,328872698,cliente132@example.com,Curitiba,2025-10-14
+133,Cliente 133,242224154,cliente133@example.com,Rio de Janeiro,2025-07-06
+134,Cliente 134,362298393,cliente134@example.com,Rio de Janeiro,2025-10-24
+135,Cliente 135,269379374,cliente135@example.com,Belo Horizonte,2026-03-06
+136,Cliente 136,855420240,cliente136@example.com,Rio de Janeiro,2026-04-10
+137,Cliente 137,966616964,cliente137@example.com,Curitiba,2025-06-05
+138,Cliente 138,817112652,cliente138@example.com,Curitiba,2025-11-01
+139,Cliente 139,812308209,cliente139@example.com,Brasilia,2025-08-08
+140,Cliente 140,383968123,cliente140@example.com,Brasilia,2025-07-25
+141,Cliente 141,897163846,cliente141@example.com,Curitiba,2025-08-19
+142,Cliente 142,392431670,cliente142@example.com,Rio de Janeiro,2026-04-06
+143,Cliente 143,326161867,cliente143@example.com,Rio de Janeiro,2025-09-13
+144,Cliente 144,838194420,cliente144@example.com,Rio de Janeiro,2026-02-14
+145,Cliente 145,624557080,cliente145@example.com,Rio de Janeiro,2025-06-27
+146,Cliente 146,199104722,cliente146@example.com,Belo Horizonte,2025-10-20
+147,Cliente 147,147337803,cliente147@example.com,Brasilia,2025-11-18
+148,Cliente 148,927982963,cliente148@example.com,Sao Paulo,2026-04-23
+149,Cliente 149,381272327,cliente149@example.com,Sao Paulo,2026-06-15
+150,Cliente 150,574417266,cliente150@example.com,Curitiba,2026-05-28
+151,Cliente 151,559225330,cliente151@example.com,Curitiba,2025-06-05
+152,Cliente 152,220123666,cliente152@example.com,Brasilia,2026-05-20
+153,Cliente 153,260045822,cliente153@example.com,Curitiba,2025-06-19
+154,Cliente 154,996139578,cliente154@example.com,Rio de Janeiro,2026-03-26
+155,Cliente 155,693269304,cliente155@example.com,Sao Paulo,2026-01-07
+156,Cliente 156,236843584,cliente156@example.com,Brasilia,2025-11-05
+157,Cliente 157,491541578,cliente157@example.com,Brasilia,2025-12-01
+158,Cliente 158,325567963,cliente158@example.com,Sao Paulo,2026-05-08
+159,Cliente 159,210373808,cliente159@example.com,Rio de Janeiro,2026-07-05
+160,Cliente 160,701170349,cliente160@example.com,Belo Horizonte,2026-04-14
+161,Cliente 161,904745462,cliente161@example.com,Sao Paulo,2025-09-30
+162,Cliente 162,274484941,cliente162@example.com,Sao Paulo,2025-12-29
+163,Cliente 163,126614158,cliente163@example.com,Sao Paulo,2026-06-13
+164,Cliente 164,456681425,cliente164@example.com,Belo Horizonte,2026-05-09
+165,Cliente 165,889262019,cliente165@example.com,Sao Paulo,2025-10-15
+166,Cliente 166,270937380,cliente166@example.com,Brasilia,2025-12-13
+167,Cliente 167,141580226,cliente167@example.com,Belo Horizonte,2025-09-22
+168,Cliente 168,314289692,cliente168@example.com,Belo Horizonte,2025-11-27
+169,Cliente 169,427696198,cliente169@example.com,Sao Paulo,2025-09-23
+170,Cliente 170,125409494,cliente170@example.com,Sao Paulo,2025-12-22
+171,Cliente 171,452468587,cliente171@example.com,Rio de Janeiro,2025-07-06
+172,Cliente 172,930353157,cliente172@example.com,Rio de Janeiro,2025-11-27
+173,Cliente 173,788785773,cliente173@example.com,Curitiba,2025-12-22
+174,Cliente 174,829627019,cliente174@example.com,Curitiba,2025-11-17
+175,Cliente 175,129635852,cliente175@example.com,Brasilia,2025-10-12
+176,Cliente 176,291735734,cliente176@example.com,Curitiba,2025-10-14
+177,Cliente 177,141078352,cliente177@example.com,Brasilia,2026-04-02
+178,Cliente 178,566609283,cliente178@example.com,Rio de Janeiro,2026-06-09
+179,Cliente 179,944420824,cliente179@example.com,Rio de Janeiro,2026-01-10
+180,Cliente 180,750911797,cliente180@example.com,Curitiba,2025-07-30
+181,Cliente 181,513600440,cliente181@example.com,Curitiba,2025-09-06
+182,Cliente 182,373506211,cliente182@example.com,Brasilia,2026-05-29
+183,Cliente 183,568213197,cliente183@example.com,Brasilia,2026-02-22
+184,Cliente 184,965984448,cliente184@example.com,Curitiba,2026-05-18
+185,Cliente 185,872482077,cliente185@example.com,Sao Paulo,2025-12-04
+186,Cliente 186,563102056,cliente186@example.com,Brasilia,2026-05-07
+187,Cliente 187,454549587,cliente187@example.com,Curitiba,2025-11-08
+188,Cliente 188,812306873,cliente188@example.com,Brasilia,2026-06-04
+189,Cliente 189,422468580,cliente189@example.com,Curitiba,2025-11-06
+190,Cliente 190,816070802,cliente190@example.com,Belo Horizonte,2025-11-15
+191,Cliente 191,532074125,cliente191@example.com,Rio de Janeiro,2026-03-11
+192,Cliente 192,236674237,cliente192@example.com,Sao Paulo,2026-01-02
+193,Cliente 193,813962536,cliente193@example.com,Belo Horizonte,2026-05-13
+194,Cliente 194,903303363,cliente194@example.com,Sao Paulo,2026-04-12
+195,Cliente 195,711072118,cliente195@example.com,Rio de Janeiro,2025-12-25
+196,Cliente 196,688343096,cliente196@example.com,Brasilia,2025-11-03
+197,Cliente 197,408071259,cliente197@example.com,Sao Paulo,2026-01-07
+198,Cliente 198,943702118,cliente198@example.com,Curitiba,2026-04-07
+199,Cliente 199,802984810,cliente199@example.com,Rio de Janeiro,2026-01-25
+200,Cliente 200,574364121,cliente200@example.com,Belo Horizonte,2026-05-12
+201,Cliente 201,329460134,cliente201@example.com,Curitiba,2026-01-29
+202,Cliente 202,952266893,cliente202@example.com,Sao Paulo,2026-05-04
+203,Cliente 203,191048514,cliente203@example.com,Rio de Janeiro,2026-02-19
+204,Cliente 204,812807629,cliente204@example.com,Curitiba,2025-11-19
+205,Cliente 205,200273738,cliente205@example.com,Sao Paulo,2026-05-11
+206,Cliente 206,433310361,cliente206@example.com,Sao Paulo,2025-09-10
+207,Cliente 207,258220114,cliente207@example.com,Brasilia,2025-06-24
+208,Cliente 208,362897676,cliente208@example.com,Belo Horizonte,2026-04-09
+209,Cliente 209,925159146,cliente209@example.com,Brasilia,2026-01-20
+210,Cliente 210,545002643,cliente210@example.com,Curitiba,2025-09-08
+211,Cliente 211,871318048,cliente211@example.com,Belo Horizonte,2026-02-09
+212,Cliente 212,529123992,cliente212@example.com,Sao Paulo,2025-08-15
+213,Cliente 213,804436922,cliente213@example.com,Brasilia,2026-06-20
+214,Cliente 214,926830795,cliente214@example.com,Brasilia,2026-07-04
+215,Cliente 215,556497252,cliente215@example.com,Sao Paulo,2025-08-30
+216,Cliente 216,963406382,cliente216@example.com,Curitiba,2026-01-24
+217,Cliente 217,153921577,cliente217@example.com,Curitiba,2025-10-06
+218,Cliente 218,230307805,cliente218@example.com,Belo Horizonte,2025-08-08
+219,Cliente 219,960514523,cliente219@example.com,Belo Horizonte,2026-05-08
+220,Cliente 220,670298515,cliente220@example.com,Curitiba,2026-04-01
+221,Cliente 221,440696084,cliente221@example.com,Belo Horizonte,2026-04-10
+222,Cliente 222,975106572,cliente222@example.com,Curitiba,2026-01-05
+223,Cliente 223,991816852,cliente223@example.com,Curitiba,2026-01-15
+224,Cliente 224,270894498,cliente224@example.com,Belo Horizonte,2026-01-17
+225,Cliente 225,378304807,cliente225@example.com,Sao Paulo,2026-04-23
+226,Cliente 226,397760792,cliente226@example.com,Curitiba,2026-02-04
+227,Cliente 227,772966010,cliente227@example.com,Sao Paulo,2025-10-19
+228,Cliente 228,572309605,cliente228@example.com,Brasilia,2026-06-01
+229,Cliente 229,406798268,cliente229@example.com,Sao Paulo,2025-10-18
+230,Cliente 230,460613550,cliente230@example.com,Rio de Janeiro,2026-03-04
+231,Cliente 231,186519602,cliente231@example.com,Sao Paulo,2025-08-17
+232,Cliente 232,348315126,cliente232@example.com,Belo Horizonte,2026-05-22
+233,Cliente 233,264073400,cliente233@example.com,Sao Paulo,2025-07-03
+234,Cliente 234,545461013,cliente234@example.com,Belo Horizonte,2025-11-17
+235,Cliente 235,682624278,cliente235@example.com,Belo Horizonte,2025-12-30
+236,Cliente 236,166857303,cliente236@example.com,Sao Paulo,2026-01-02
+237,Cliente 237,518197538,cliente237@example.com,Curitiba,2026-05-23
+238,Cliente 238,120972273,cliente238@example.com,Curitiba,2025-12-12
+239,Cliente 239,612153089,cliente239@example.com,Brasilia,2025-11-28
+240,Cliente 240,420632895,cliente240@example.com,Belo Horizonte,2026-01-01
+241,Cliente 241,677909930,cliente241@example.com,Curitiba,2026-04-05
+242,Cliente 242,336801619,cliente242@example.com,Belo Horizonte,2025-09-21
+243,Cliente 243,393062061,cliente243@example.com,Belo Horizonte,2026-02-04
+244,Cliente 244,131165166,cliente244@example.com,Belo Horizonte,2025-11-20
+245,Cliente 245,818197581,cliente245@example.com,Belo Horizonte,2026-06-06
+246,Cliente 246,277215428,cliente246@example.com,Belo Horizonte,2025-08-05
+247,Cliente 247,768143326,cliente247@example.com,Curitiba,2025-06-14
+248,Cliente 248,523076025,cliente248@example.com,Curitiba,2026-03-16
+249,Cliente 249,811890569,cliente249@example.com,Brasilia,2025-07-13
+250,Cliente 250,790147183,cliente250@example.com,Belo Horizonte,2025-08-09
+251,Cliente 251,595744935,cliente251@example.com,Sao Paulo,2025-06-26
+252,Cliente 252,379340713,cliente252@example.com,Belo Horizonte,2025-11-15
+253,Cliente 253,327268503,cliente253@example.com,Belo Horizonte,2025-11-15
+254,Cliente 254,462388455,cliente254@example.com,Belo Horizonte,2025-10-21
+255,Cliente 255,907464398,cliente255@example.com,Belo Horizonte,2025-10-08
+256,Cliente 256,996478772,cliente256@example.com,Brasilia,2026-01-27
+257,Cliente 257,120812641,cliente257@example.com,Curitiba,2025-06-27
+258,Cliente 258,475767056,cliente258@example.com,Sao Paulo,2026-04-29
+259,Cliente 259,173678414,cliente259@example.com,Brasilia,2026-06-22
+260,Cliente 260,133318206,cliente260@example.com,Sao Paulo,2025-09-11
+261,Cliente 261,121882877,cliente261@example.com,Curitiba,2025-08-18
+262,Cliente 262,356135680,cliente262@example.com,Sao Paulo,2026-01-29
+263,Cliente 263,818825964,cliente263@example.com,Brasilia,2026-03-16
+264,Cliente 264,334037646,cliente264@example.com,Belo Horizonte,2026-05-25
+265,Cliente 265,375139575,cliente265@example.com,Rio de Janeiro,2025-08-25
+266,Cliente 266,750572325,cliente266@example.com,Curitiba,2026-06-18
+267,Cliente 267,871330207,cliente267@example.com,Brasilia,2026-07-04
+268,Cliente 268,979717936,cliente268@example.com,Sao Paulo,2025-11-07
+269,Cliente 269,216070149,cliente269@example.com,Curitiba,2025-06-14
+270,Cliente 270,434961542,cliente270@example.com,Curitiba,2026-05-13
+271,Cliente 271,502982778,cliente271@example.com,Belo Horizonte,2026-06-02
+272,Cliente 272,312954978,cliente272@example.com,Brasilia,2026-03-31
+273,Cliente 273,841541582,cliente273@example.com,Sao Paulo,2025-07-23
+274,Cliente 274,848605284,cliente274@example.com,Rio de Janeiro,2026-05-17
+275,Cliente 275,744687060,cliente275@example.com,Brasilia,2026-03-17
+276,Cliente 276,940348305,cliente276@example.com,Brasilia,2025-11-25
+277,Cliente 277,672030854,cliente277@example.com,Belo Horizonte,2026-05-05
+278,Cliente 278,497897455,cliente278@example.com,Brasilia,2026-02-15
+279,Cliente 279,795294275,cliente279@example.com,Rio de Janeiro,2025-06-07
+280,Cliente 280,551034639,cliente280@example.com,Belo Horizonte,2025-07-25
+281,Cliente 281,565492204,cliente281@example.com,Rio de Janeiro,2026-04-22
+282,Cliente 282,989817696,cliente282@example.com,Belo Horizonte,2026-05-29
+283,Cliente 283,264272995,cliente283@example.com,Belo Horizonte,2025-08-30
+284,Cliente 284,887906704,cliente284@example.com,Curitiba,2026-04-30
+285,Cliente 285,389998761,cliente285@example.com,Curitiba,2026-03-03
+286,Cliente 286,931764920,cliente286@example.com,Belo Horizonte,2026-01-25
+287,Cliente 287,567694547,cliente287@example.com,Curitiba,2025-10-16
+288,Cliente 288,446071904,cliente288@example.com,Sao Paulo,2025-07-15
+289,Cliente 289,399496923,cliente289@example.com,Belo Horizonte,2025-10-03
+290,Cliente 290,905817775,cliente290@example.com,Belo Horizonte,2026-03-19
+291,Cliente 291,755338677,cliente291@example.com,Belo Horizonte,2025-11-20
+292,Cliente 292,130816384,cliente292@example.com,Belo Horizonte,2025-11-14
+293,Cliente 293,295249057,cliente293@example.com,Belo Horizonte,2025-09-17
+294,Cliente 294,480990401,cliente294@example.com,Rio de Janeiro,2025-11-22
+295,Cliente 295,400281010,cliente295@example.com,Curitiba,2026-05-26
+296,Cliente 296,396641124,cliente296@example.com,Curitiba,2025-06-06
+297,Cliente 297,654724287,cliente297@example.com,Sao Paulo,2025-07-14
+298,Cliente 298,359154084,cliente298@example.com,Belo Horizonte,2026-02-06
+299,Cliente 299,696115913,cliente299@example.com,Sao Paulo,2026-05-20
+300,Cliente 300,611201082,cliente300@example.com,Belo Horizonte,2026-01-16
+301,Cliente 301,951405188,cliente301@example.com,Brasilia,2025-07-18
+302,Cliente 302,415933049,cliente302@example.com,Sao Paulo,2025-12-25
+303,Cliente 303,842800803,cliente303@example.com,Sao Paulo,2025-11-04
+304,Cliente 304,812921644,cliente304@example.com,Curitiba,2025-12-06
+305,Cliente 305,608159580,cliente305@example.com,Curitiba,2026-02-27
+306,Cliente 306,469106688,cliente306@example.com,Belo Horizonte,2026-06-17
+307,Cliente 307,690975123,cliente307@example.com,Rio de Janeiro,2025-11-28
+308,Cliente 308,854684750,cliente308@example.com,Belo Horizonte,2025-10-17
+309,Cliente 309,429233929,cliente309@example.com,Rio de Janeiro,2025-09-27
+310,Cliente 310,229553265,cliente310@example.com,Sao Paulo,2025-11-09
+311,Cliente 311,228370927,cliente311@example.com,Curitiba,2026-06-26
+312,Cliente 312,841057474,cliente312@example.com,Sao Paulo,2025-09-07
+313,Cliente 313,332341238,cliente313@example.com,Belo Horizonte,2025-10-20
+314,Cliente 314,878017216,cliente314@example.com,Curitiba,2026-06-25
+315,Cliente 315,663324548,cliente315@example.com,Curitiba,2025-10-23
+316,Cliente 316,207939087,cliente316@example.com,Sao Paulo,2025-10-30
+317,Cliente 317,344258191,cliente317@example.com,Rio de Janeiro,2025-08-31
+318,Cliente 318,424557359,cliente318@example.com,Brasilia,2026-05-29
+319,Cliente 319,673523188,cliente319@example.com,Sao Paulo,2025-10-19
+320,Cliente 320,148872110,cliente320@example.com,Brasilia,2026-03-11
+321,Cliente 321,413679331,cliente321@example.com,Sao Paulo,2026-04-23
+322,Cliente 322,908304440,cliente322@example.com,Belo Horizonte,2025-07-23
+323,Cliente 323,113169872,cliente323@example.com,Curitiba,2025-10-24
+324,Cliente 324,604011128,cliente324@example.com,Belo Horizonte,2026-01-12
+325,Cliente 325,465830215,cliente325@example.com,Sao Paulo,2025-06-27
+326,Cliente 326,371096600,cliente326@example.com,Belo Horizonte,2025-07-29
+327,Cliente 327,982739959,cliente327@example.com,Brasilia,2025-12-23
+328,Cliente 328,628008852,cliente328@example.com,Brasilia,2026-03-23
+329,Cliente 329,775862179,cliente329@example.com,Brasilia,2025-08-17
+330,Cliente 330,260199682,cliente330@example.com,Curitiba,2025-11-03
+331,Cliente 331,191462297,cliente331@example.com,Sao Paulo,2025-07-31
+332,Cliente 332,699226355,cliente332@example.com,Belo Horizonte,2026-04-07
+333,Cliente 333,740086326,cliente333@example.com,Curitiba,2025-09-24
+334,Cliente 334,932894596,cliente334@example.com,Curitiba,2025-12-12
+335,Cliente 335,583736219,cliente335@example.com,Belo Horizonte,2025-10-31
+336,Cliente 336,731924051,cliente336@example.com,Belo Horizonte,2025-11-04
+337,Cliente 337,710561240,cliente337@example.com,Curitiba,2025-07-01
+338,Cliente 338,754586204,cliente338@example.com,Brasilia,2026-06-26
+339,Cliente 339,323110563,cliente339@example.com,Sao Paulo,2025-10-14
+340,Cliente 340,809129316,cliente340@example.com,Brasilia,2025-08-20
+341,Cliente 341,357553274,cliente341@example.com,Sao Paulo,2026-03-10
+342,Cliente 342,180600295,cliente342@example.com,Sao Paulo,2025-06-02
+343,Cliente 343,538642403,cliente343@example.com,Belo Horizonte,2026-05-19
+344,Cliente 344,737599912,cliente344@example.com,Belo Horizonte,2025-10-28
+345,Cliente 345,135046782,cliente345@example.com,Sao Paulo,2025-10-26
+346,Cliente 346,859088046,cliente346@example.com,Rio de Janeiro,2026-05-26
+347,Cliente 347,587512424,cliente347@example.com,Brasilia,2026-05-18
+348,Cliente 348,350636897,cliente348@example.com,Rio de Janeiro,2026-04-17
+349,Cliente 349,733281747,cliente349@example.com,Sao Paulo,2026-01-04
+350,Cliente 350,223240112,cliente350@example.com,Curitiba,2025-09-24
+351,Cliente 351,795392488,cliente351@example.com,Sao Paulo,2025-10-15
+352,Cliente 352,987588450,cliente352@example.com,Sao Paulo,2025-07-07
+353,Cliente 353,164035859,cliente353@example.com,Sao Paulo,2025-11-05
+354,Cliente 354,738923667,cliente354@example.com,Curitiba,2025-10-26
+355,Cliente 355,571537429,cliente355@example.com,Brasilia,2026-01-26
+356,Cliente 356,839462365,cliente356@example.com,Rio de Janeiro,2026-05-25
+357,Cliente 357,532190231,cliente357@example.com,Rio de Janeiro,2026-02-12
+358,Cliente 358,679800791,cliente358@example.com,Belo Horizonte,2026-01-11
+359,Cliente 359,186373782,cliente359@example.com,Curitiba,2025-06-21
+360,Cliente 360,563887247,cliente360@example.com,Rio de Janeiro,2026-04-06
+361,Cliente 361,368830491,cliente361@example.com,Brasilia,2025-07-17
+362,Cliente 362,345805719,cliente362@example.com,Curitiba,2026-03-28
+363,Cliente 363,122275263,cliente363@example.com,Rio de Janeiro,2026-03-23
+364,Cliente 364,143198431,cliente364@example.com,Sao Paulo,2026-01-27
+365,Cliente 365,657233178,cliente365@example.com,Belo Horizonte,2025-10-21
+366,Cliente 366,294872482,cliente366@example.com,Curitiba,2026-01-10
+367,Cliente 367,781594897,cliente367@example.com,Belo Horizonte,2025-07-17
+368,Cliente 368,604669821,cliente368@example.com,Rio de Janeiro,2025-12-27
+369,Cliente 369,457887167,cliente369@example.com,Rio de Janeiro,2026-05-10
+370,Cliente 370,212313264,cliente370@example.com,Sao Paulo,2025-11-16
+371,Cliente 371,542000551,cliente371@example.com,Belo Horizonte,2025-10-26
+372,Cliente 372,811443654,cliente372@example.com,Belo Horizonte,2026-06-25
+373,Cliente 373,690661740,cliente373@example.com,Brasilia,2026-01-19
+374,Cliente 374,194553481,cliente374@example.com,Rio de Janeiro,2025-10-08
+375,Cliente 375,447112584,cliente375@example.com,Brasilia,2026-07-01
+376,Cliente 376,533979662,cliente376@example.com,Curitiba,2025-06-01
+377,Cliente 377,806157458,cliente377@example.com,Curitiba,2026-01-23
+378,Cliente 378,543721204,cliente378@example.com,Brasilia,2025-09-05
+379,Cliente 379,656670062,cliente379@example.com,Rio de Janeiro,2026-04-15
+380,Cliente 380,912224654,cliente380@example.com,Belo Horizonte,2026-04-17
+381,Cliente 381,574637858,cliente381@example.com,Brasilia,2025-09-13
+382,Cliente 382,386749454,cliente382@example.com,Curitiba,2025-08-07
+383,Cliente 383,409268943,cliente383@example.com,Belo Horizonte,2026-05-24
+384,Cliente 384,620455331,cliente384@example.com,Brasilia,2025-06-15
+385,Cliente 385,776481264,cliente385@example.com,Curitiba,2025-10-01
+386,Cliente 386,862123506,cliente386@example.com,Sao Paulo,2025-11-07
+387,Cliente 387,691458887,cliente387@example.com,Brasilia,2026-03-10
+388,Cliente 388,538076670,cliente388@example.com,Brasilia,2025-09-24
+389,Cliente 389,221827951,cliente389@example.com,Belo Horizonte,2025-07-31
+390,Cliente 390,795472980,cliente390@example.com,Sao Paulo,2026-02-11
+391,Cliente 391,869446962,cliente391@example.com,Rio de Janeiro,2026-02-16
+392,Cliente 392,857429971,cliente392@example.com,Rio de Janeiro,2025-12-30
+393,Cliente 393,996278008,cliente393@example.com,Belo Horizonte,2026-01-28
+394,Cliente 394,361704064,cliente394@example.com,Belo Horizonte,2026-03-10
+395,Cliente 395,255308128,cliente395@example.com,Belo Horizonte,2025-09-06
+396,Cliente 396,743576792,cliente396@example.com,Curitiba,2026-06-18
+397,Cliente 397,246574716,cliente397@example.com,Brasilia,2025-10-20
+398,Cliente 398,929653607,cliente398@example.com,Belo Horizonte,2025-11-22
+399,Cliente 399,945805127,cliente399@example.com,Curitiba,2025-10-15
+400,Cliente 400,981058292,cliente400@example.com,Brasilia,2025-10-23
+401,Cliente 401,879591310,cliente401@example.com,Rio de Janeiro,2026-03-28
+402,Cliente 402,722687986,cliente402@example.com,Belo Horizonte,2025-08-16
+403,Cliente 403,579476614,cliente403@example.com,Curitiba,2026-02-03
+404,Cliente 404,470574014,cliente404@example.com,Rio de Janeiro,2026-03-10
+405,Cliente 405,919128302,cliente405@example.com,Curitiba,2025-12-11
+406,Cliente 406,588922557,cliente406@example.com,Rio de Janeiro,2025-09-05
+407,Cliente 407,848933239,cliente407@example.com,Sao Paulo,2026-03-20
+408,Cliente 408,511211819,cliente408@example.com,Sao Paulo,2026-07-03
+409,Cliente 409,541066404,cliente409@example.com,Brasilia,2025-11-10
+410,Cliente 410,899621068,cliente410@example.com,Belo Horizonte,2026-05-28
+411,Cliente 411,971243675,cliente411@example.com,Belo Horizonte,2025-12-15
+412,Cliente 412,812630453,cliente412@example.com,Sao Paulo,2026-02-09
+413,Cliente 413,139749508,cliente413@example.com,Sao Paulo,2026-02-13
+414,Cliente 414,733701411,cliente414@example.com,Rio de Janeiro,2025-07-22
+415,Cliente 415,572775194,cliente415@example.com,Brasilia,2026-02-25
+416,Cliente 416,590622789,cliente416@example.com,Brasilia,2026-06-05
+417,Cliente 417,254785699,cliente417@example.com,Belo Horizonte,2026-05-02
+418,Cliente 418,265744099,cliente418@example.com,Brasilia,2026-01-27
+419,Cliente 419,939156387,cliente419@example.com,Rio de Janeiro,2025-11-21
+420,Cliente 420,769219685,cliente420@example.com,Belo Horizonte,2026-04-29
+421,Cliente 421,186237917,cliente421@example.com,Rio de Janeiro,2026-05-12
+422,Cliente 422,672972597,cliente422@example.com,Belo Horizonte,2025-11-10
+423,Cliente 423,773020489,cliente423@example.com,Belo Horizonte,2026-03-05
+424,Cliente 424,138546365,cliente424@example.com,Curitiba,2025-07-06
+425,Cliente 425,352082631,cliente425@example.com,Rio de Janeiro,2025-09-25
+426,Cliente 426,901834280,cliente426@example.com,Brasilia,2026-01-09
+427,Cliente 427,205702499,cliente427@example.com,Brasilia,2026-01-14
+428,Cliente 428,278632824,cliente428@example.com,Rio de Janeiro,2025-06-15
+429,Cliente 429,149382425,cliente429@example.com,Rio de Janeiro,2025-06-29
+430,Cliente 430,415001254,cliente430@example.com,Rio de Janeiro,2025-12-09
+431,Cliente 431,562446417,cliente431@example.com,Sao Paulo,2025-10-04
+432,Cliente 432,670335494,cliente432@example.com,Belo Horizonte,2026-03-17
+433,Cliente 433,832077572,cliente433@example.com,Sao Paulo,2025-08-27
+434,Cliente 434,287979290,cliente434@example.com,Brasilia,2026-04-09
+435,Cliente 435,510753814,cliente435@example.com,Curitiba,2026-05-16
+436,Cliente 436,358589021,cliente436@example.com,Belo Horizonte,2026-03-26
+437,Cliente 437,253671484,cliente437@example.com,Sao Paulo,2026-01-23
+438,Cliente 438,784944881,cliente438@example.com,Rio de Janeiro,2026-01-22
+439,Cliente 439,374154962,cliente439@example.com,Brasilia,2026-01-25
+440,Cliente 440,408842146,cliente440@example.com,Curitiba,2025-08-20
+441,Cliente 441,179308612,cliente441@example.com,Belo Horizonte,2025-11-24
+442,Cliente 442,730900313,cliente442@example.com,Rio de Janeiro,2026-04-24
+443,Cliente 443,555598254,cliente443@example.com,Rio de Janeiro,2026-01-20
+444,Cliente 444,424400672,cliente444@example.com,Sao Paulo,2025-12-14
+445,Cliente 445,618840705,cliente445@example.com,Brasilia,2025-09-30
+446,Cliente 446,509486794,cliente446@example.com,Curitiba,2025-12-01
+447,Cliente 447,717199615,cliente447@example.com,Rio de Janeiro,2026-05-25
+448,Cliente 448,417001612,cliente448@example.com,Brasilia,2026-05-04
+449,Cliente 449,524993183,cliente449@example.com,Rio de Janeiro,2025-06-05
+450,Cliente 450,707661655,cliente450@example.com,Brasilia,2026-04-07
+451,Cliente 451,900122509,cliente451@example.com,Belo Horizonte,2025-10-25
+452,Cliente 452,932945529,cliente452@example.com,Sao Paulo,2026-04-07
+453,Cliente 453,961067882,cliente453@example.com,Rio de Janeiro,2025-09-21
+454,Cliente 454,783563240,cliente454@example.com,Sao Paulo,2026-04-14
+455,Cliente 455,369108475,cliente455@example.com,Sao Paulo,2026-04-18
+456,Cliente 456,204328975,cliente456@example.com,Brasilia,2025-11-06
+457,Cliente 457,946764061,cliente457@example.com,Belo Horizonte,2025-06-18
+458,Cliente 458,722312633,cliente458@example.com,Rio de Janeiro,2026-06-10
+459,Cliente 459,241102355,cliente459@example.com,Brasilia,2025-10-30
+460,Cliente 460,450811990,cliente460@example.com,Belo Horizonte,2025-08-29
+461,Cliente 461,315601773,cliente461@example.com,Sao Paulo,2026-03-04
+462,Cliente 462,492836532,cliente462@example.com,Curitiba,2026-02-12
+463,Cliente 463,392624015,cliente463@example.com,Sao Paulo,2025-10-10
+464,Cliente 464,985503942,cliente464@example.com,Belo Horizonte,2025-10-30
+465,Cliente 465,901611993,cliente465@example.com,Rio de Janeiro,2025-07-29
+466,Cliente 466,602866993,cliente466@example.com,Brasilia,2025-08-12
+467,Cliente 467,909763993,cliente467@example.com,Sao Paulo,2026-05-13
+468,Cliente 468,877621770,cliente468@example.com,Belo Horizonte,2026-03-13
+469,Cliente 469,492747974,cliente469@example.com,Brasilia,2025-12-20
+470,Cliente 470,114945047,cliente470@example.com,Rio de Janeiro,2026-03-02
+471,Cliente 471,232702394,cliente471@example.com,Belo Horizonte,2025-12-06
+472,Cliente 472,822443971,cliente472@example.com,Rio de Janeiro,2026-03-27
+473,Cliente 473,509123009,cliente473@example.com,Rio de Janeiro,2025-07-26
+474,Cliente 474,824600232,cliente474@example.com,Sao Paulo,2026-01-28
+475,Cliente 475,126870011,cliente475@example.com,Curitiba,2026-03-15
+476,Cliente 476,452194058,cliente476@example.com,Curitiba,2025-09-22
+477,Cliente 477,795411453,cliente477@example.com,Brasilia,2026-04-22
+478,Cliente 478,984607950,cliente478@example.com,Belo Horizonte,2026-05-25
+479,Cliente 479,424474225,cliente479@example.com,Belo Horizonte,2025-07-30
+480,Cliente 480,250084428,cliente480@example.com,Brasilia,2025-06-20
+481,Cliente 481,426808977,cliente481@example.com,Belo Horizonte,2025-07-30
+482,Cliente 482,204359116,cliente482@example.com,Sao Paulo,2026-03-03
+483,Cliente 483,245668163,cliente483@example.com,Belo Horizonte,2026-01-19
+484,Cliente 484,498370582,cliente484@example.com,Curitiba,2026-01-01
+485,Cliente 485,730651895,cliente485@example.com,Sao Paulo,2025-12-30
+486,Cliente 486,803217037,cliente486@example.com,Brasilia,2026-02-06
+487,Cliente 487,761051532,cliente487@example.com,Belo Horizonte,2025-10-22
+488,Cliente 488,135128844,cliente488@example.com,Rio de Janeiro,2025-09-20
+489,Cliente 489,576078963,cliente489@example.com,Belo Horizonte,2025-09-29
+490,Cliente 490,489431174,cliente490@example.com,Brasilia,2026-05-18
+491,Cliente 491,494422907,cliente491@example.com,Curitiba,2026-04-27
+492,Cliente 492,485123110,cliente492@example.com,Brasilia,2025-12-21
+493,Cliente 493,396225446,cliente493@example.com,Sao Paulo,2025-08-02
+494,Cliente 494,984968439,cliente494@example.com,Belo Horizonte,2025-07-17
+495,Cliente 495,811642514,cliente495@example.com,Sao Paulo,2026-04-25
+496,Cliente 496,786650291,cliente496@example.com,Curitiba,2025-06-11
+497,Cliente 497,154308262,cliente497@example.com,Rio de Janeiro,2025-10-03
+498,Cliente 498,235209737,cliente498@example.com,Curitiba,2025-09-14
+499,Cliente 499,173669588,cliente499@example.com,Curitiba,2025-09-15
+500,Cliente 500,729624046,cliente500@example.com,Sao Paulo,2025-09-28
+501,Cliente 501,452788129,cliente501@example.com,Sao Paulo,2026-04-02
+502,Cliente 502,103044648,cliente502@example.com,Rio de Janeiro,2025-08-14
+503,Cliente 503,239577989,cliente503@example.com,Curitiba,2025-10-07
+504,Cliente 504,957397689,cliente504@example.com,Sao Paulo,2025-07-27
+505,Cliente 505,809805235,cliente505@example.com,Brasilia,2025-08-07
+506,Cliente 506,115956152,cliente506@example.com,Rio de Janeiro,2025-09-30
+507,Cliente 507,732276010,cliente507@example.com,Rio de Janeiro,2025-06-09
+508,Cliente 508,287095435,cliente508@example.com,Rio de Janeiro,2025-06-27
+509,Cliente 509,236105947,cliente509@example.com,Belo Horizonte,2026-02-25
+510,Cliente 510,222030010,cliente510@example.com,Brasilia,2026-01-30
+511,Cliente 511,581331845,cliente511@example.com,Rio de Janeiro,2026-02-18
+512,Cliente 512,737444033,cliente512@example.com,Brasilia,2026-01-18
+513,Cliente 513,640992677,cliente513@example.com,Sao Paulo,2026-04-11
+514,Cliente 514,146562851,cliente514@example.com,Curitiba,2025-11-02
+515,Cliente 515,591819409,cliente515@example.com,Brasilia,2025-07-02
+516,Cliente 516,614302907,cliente516@example.com,Belo Horizonte,2026-01-05
+517,Cliente 517,836691577,cliente517@example.com,Brasilia,2026-02-07
+518,Cliente 518,864935082,cliente518@example.com,Belo Horizonte,2025-07-08
+519,Cliente 519,186748119,cliente519@example.com,Rio de Janeiro,2026-04-08
+520,Cliente 520,259272239,cliente520@example.com,Brasilia,2025-08-04
+521,Cliente 521,395296179,cliente521@example.com,Curitiba,2026-04-21
+522,Cliente 522,728530544,cliente522@example.com,Curitiba,2026-05-31
+523,Cliente 523,449165212,cliente523@example.com,Belo Horizonte,2026-04-02
+524,Cliente 524,669681065,cliente524@example.com,Rio de Janeiro,2026-01-19
+525,Cliente 525,642831335,cliente525@example.com,Curitiba,2026-01-07
+526,Cliente 526,206492059,cliente526@example.com,Brasilia,2026-05-02
+527,Cliente 527,798916441,cliente527@example.com,Curitiba,2026-06-05
+528,Cliente 528,330879256,cliente528@example.com,Belo Horizonte,2026-01-18
+529,Cliente 529,345343109,cliente529@example.com,Belo Horizonte,2025-11-21
+530,Cliente 530,988434627,cliente530@example.com,Belo Horizonte,2025-12-22
+531,Cliente 531,546665485,cliente531@example.com,Brasilia,2025-11-08
+532,Cliente 532,558234365,cliente532@example.com,Rio de Janeiro,2026-05-07
+533,Cliente 533,373685835,cliente533@example.com,Rio de Janeiro,2025-08-18
+534,Cliente 534,837468465,cliente534@example.com,Belo Horizonte,2025-07-05
+535,Cliente 535,197951867,cliente535@example.com,Brasilia,2025-07-18
+536,Cliente 536,563723880,cliente536@example.com,Brasilia,2026-06-17
+537,Cliente 537,893276164,cliente537@example.com,Rio de Janeiro,2025-08-06
+538,Cliente 538,697398528,cliente538@example.com,Brasilia,2026-03-28
+539,Cliente 539,702998820,cliente539@example.com,Curitiba,2025-11-16
+540,Cliente 540,819421270,cliente540@example.com,Brasilia,2025-12-28
+541,Cliente 541,479673044,cliente541@example.com,Belo Horizonte,2026-06-05
+542,Cliente 542,155239803,cliente542@example.com,Rio de Janeiro,2026-04-04
+543,Cliente 543,435489452,cliente543@example.com,Rio de Janeiro,2025-07-24
+544,Cliente 544,720535283,cliente544@example.com,Curitiba,2025-09-17
+545,Cliente 545,266140258,cliente545@example.com,Belo Horizonte,2025-09-23
+546,Cliente 546,216198604,cliente546@example.com,Rio de Janeiro,2026-03-12
+547,Cliente 547,494665673,cliente547@example.com,Brasilia,2026-06-26
+548,Cliente 548,399110343,cliente548@example.com,Curitiba,2025-09-24
+549,Cliente 549,966747347,cliente549@example.com,Belo Horizonte,2026-03-15
+550,Cliente 550,924024405,cliente550@example.com,Curitiba,2026-04-11
+551,Cliente 551,824750726,cliente551@example.com,Curitiba,2025-06-14
+552,Cliente 552,753903309,cliente552@example.com,Rio de Janeiro,2025-06-15
+553,Cliente 553,293720285,cliente553@example.com,Rio de Janeiro,2026-05-26
+554,Cliente 554,918630985,cliente554@example.com,Rio de Janeiro,2025-11-21
+555,Cliente 555,476908532,cliente555@example.com,Brasilia,2025-09-01
+556,Cliente 556,253815116,cliente556@example.com,Curitiba,2026-05-03
+557,Cliente 557,530338918,cliente557@example.com,Brasilia,2025-08-12
+558,Cliente 558,895609471,cliente558@example.com,Brasilia,2025-07-17
+559,Cliente 559,901131404,cliente559@example.com,Curitiba,2025-09-19
+560,Cliente 560,503935666,cliente560@example.com,Belo Horizonte,2026-01-19
+561,Cliente 561,466034277,cliente561@example.com,Sao Paulo,2025-12-07
+562,Cliente 562,434618074,cliente562@example.com,Rio de Janeiro,2026-07-03
+563,Cliente 563,709448939,cliente563@example.com,Curitiba,2025-07-14
+564,Cliente 564,156488296,cliente564@example.com,Sao Paulo,2025-08-20
+565,Cliente 565,910069356,cliente565@example.com,Curitiba,2025-06-26
+566,Cliente 566,823668399,cliente566@example.com,Brasilia,2025-10-18
+567,Cliente 567,575788930,cliente567@example.com,Belo Horizonte,2026-02-04
+568,Cliente 568,751842899,cliente568@example.com,Belo Horizonte,2025-12-30
+569,Cliente 569,393310667,cliente569@example.com,Sao Paulo,2026-06-22
+570,Cliente 570,650127661,cliente570@example.com,Brasilia,2025-11-24
+571,Cliente 571,561616250,cliente571@example.com,Brasilia,2025-10-24
+572,Cliente 572,828230915,cliente572@example.com,Curitiba,2026-02-05
+573,Cliente 573,665791188,cliente573@example.com,Rio de Janeiro,2025-06-24
+574,Cliente 574,336779871,cliente574@example.com,Belo Horizonte,2026-04-03
+575,Cliente 575,158821683,cliente575@example.com,Brasilia,2025-09-13
+576,Cliente 576,423646570,cliente576@example.com,Sao Paulo,2026-06-28
+577,Cliente 577,247354744,cliente577@example.com,Rio de Janeiro,2025-10-27
+578,Cliente 578,452318696,cliente578@example.com,Brasilia,2025-06-04
+579,Cliente 579,634063428,cliente579@example.com,Belo Horizonte,2025-08-29
+580,Cliente 580,238712095,cliente580@example.com,Belo Horizonte,2026-02-28
+581,Cliente 581,855561271,cliente581@example.com,Sao Paulo,2026-02-12
+582,Cliente 582,699924859,cliente582@example.com,Rio de Janeiro,2025-07-07
+583,Cliente 583,526351920,cliente583@example.com,Brasilia,2026-01-10
+584,Cliente 584,120123575,cliente584@example.com,Belo Horizonte,2025-07-10
+585,Cliente 585,436146289,cliente585@example.com,Curitiba,2026-01-06
+586,Cliente 586,715683222,cliente586@example.com,Belo Horizonte,2026-05-30
+587,Cliente 587,787346882,cliente587@example.com,Belo Horizonte,2025-10-27
+588,Cliente 588,223666470,cliente588@example.com,Belo Horizonte,2025-06-11
+589,Cliente 589,448717183,cliente589@example.com,Sao Paulo,2026-04-13
+590,Cliente 590,594025283,cliente590@example.com,Rio de Janeiro,2025-07-16
+591,Cliente 591,568915703,cliente591@example.com,Brasilia,2025-10-03
+592,Cliente 592,567804106,cliente592@example.com,Curitiba,2025-12-23
+593,Cliente 593,662600500,cliente593@example.com,Brasilia,2025-12-20
+594,Cliente 594,433154770,cliente594@example.com,Rio de Janeiro,2025-09-22
+595,Cliente 595,457629711,cliente595@example.com,Sao Paulo,2025-07-10
+596,Cliente 596,648127255,cliente596@example.com,Brasilia,2026-02-27
+597,Cliente 597,647556857,cliente597@example.com,Sao Paulo,2026-07-03
+598,Cliente 598,475138838,cliente598@example.com,Rio de Janeiro,2026-06-08
+599,Cliente 599,979339361,cliente599@example.com,Sao Paulo,2025-09-29
+600,Cliente 600,210385522,cliente600@example.com,Sao Paulo,2025-10-10
+601,Cliente 601,311818984,cliente601@example.com,Sao Paulo,2026-04-05
+602,Cliente 602,264142683,cliente602@example.com,Brasilia,2025-08-30
+603,Cliente 603,929839316,cliente603@example.com,Belo Horizonte,2026-01-24
+604,Cliente 604,910080036,cliente604@example.com,Curitiba,2026-06-25
+605,Cliente 605,722199123,cliente605@example.com,Belo Horizonte,2026-05-15
+606,Cliente 606,706118438,cliente606@example.com,Curitiba,2025-11-13
+607,Cliente 607,773469560,cliente607@example.com,Rio de Janeiro,2025-08-17
+608,Cliente 608,572191734,cliente608@example.com,Brasilia,2026-01-27
+609,Cliente 609,574817290,cliente609@example.com,Rio de Janeiro,2025-10-19
+610,Cliente 610,735032128,cliente610@example.com,Brasilia,2025-11-28
+611,Cliente 611,644748834,cliente611@example.com,Brasilia,2025-11-06
+612,Cliente 612,595792218,cliente612@example.com,Belo Horizonte,2025-06-20
+613,Cliente 613,161085229,cliente613@example.com,Rio de Janeiro,2025-10-25
+614,Cliente 614,182389284,cliente614@example.com,Brasilia,2026-04-11
+615,Cliente 615,737888347,cliente615@example.com,Curitiba,2025-12-14
+616,Cliente 616,596832859,cliente616@example.com,Curitiba,2026-03-11
+617,Cliente 617,950207886,cliente617@example.com,Brasilia,2026-01-17
+618,Cliente 618,969533218,cliente618@example.com,Curitiba,2026-04-30
+619,Cliente 619,302120588,cliente619@example.com,Rio de Janeiro,2026-04-06
+620,Cliente 620,610702777,cliente620@example.com,Curitiba,2025-08-17
+621,Cliente 621,166436383,cliente621@example.com,Belo Horizonte,2025-07-23
+622,Cliente 622,970768982,cliente622@example.com,Rio de Janeiro,2026-06-01
+623,Cliente 623,190547712,cliente623@example.com,Curitiba,2026-04-27
+624,Cliente 624,285283722,cliente624@example.com,Brasilia,2025-10-05
+625,Cliente 625,859803019,cliente625@example.com,Belo Horizonte,2026-01-11
+626,Cliente 626,662714327,cliente626@example.com,Curitiba,2026-04-09
+627,Cliente 627,270452446,cliente627@example.com,Rio de Janeiro,2025-12-08
+628,Cliente 628,403754671,cliente628@example.com,Belo Horizonte,2025-12-27
+629,Cliente 629,931575232,cliente629@example.com,Rio de Janeiro,2026-05-14
+630,Cliente 630,741975062,cliente630@example.com,Brasilia,2026-04-20
+631,Cliente 631,795038832,cliente631@example.com,Rio de Janeiro,2025-07-04
+632,Cliente 632,454002758,cliente632@example.com,Brasilia,2026-03-13
+633,Cliente 633,828404274,cliente633@example.com,Belo Horizonte,2025-10-24
+634,Cliente 634,370578414,cliente634@example.com,Curitiba,2025-08-16
+635,Cliente 635,457944766,cliente635@example.com,Brasilia,2026-03-26
+636,Cliente 636,812548074,cliente636@example.com,Sao Paulo,2025-11-27
+637,Cliente 637,433108786,cliente637@example.com,Belo Horizonte,2025-08-06
+638,Cliente 638,738920648,cliente638@example.com,Brasilia,2025-11-06
+639,Cliente 639,700138002,cliente639@example.com,Belo Horizonte,2026-04-26
+640,Cliente 640,950040559,cliente640@example.com,Rio de Janeiro,2025-08-05
+641,Cliente 641,819532005,cliente641@example.com,Curitiba,2025-07-18
+642,Cliente 642,793663866,cliente642@example.com,Belo Horizonte,2026-02-16
+643,Cliente 643,488509962,cliente643@example.com,Brasilia,2025-12-03
+644,Cliente 644,431642423,cliente644@example.com,Sao Paulo,2025-09-18
+645,Cliente 645,466932310,cliente645@example.com,Belo Horizonte,2025-09-07
+646,Cliente 646,343248743,cliente646@example.com,Sao Paulo,2025-08-19
+647,Cliente 647,182855381,cliente647@example.com,Rio de Janeiro,2025-07-22
+648,Cliente 648,645127678,cliente648@example.com,Curitiba,2026-06-14
+649,Cliente 649,665359037,cliente649@example.com,Brasilia,2026-05-05
+650,Cliente 650,461597989,cliente650@example.com,Curitiba,2025-08-07
+651,Cliente 651,741288486,cliente651@example.com,Belo Horizonte,2025-08-18
+652,Cliente 652,274211616,cliente652@example.com,Sao Paulo,2026-05-21
+653,Cliente 653,927959968,cliente653@example.com,Curitiba,2025-08-24
+654,Cliente 654,874364348,cliente654@example.com,Belo Horizonte,2025-06-23
+655,Cliente 655,541156077,cliente655@example.com,Rio de Janeiro,2026-05-13
+656,Cliente 656,872649234,cliente656@example.com,Sao Paulo,2026-01-14
+657,Cliente 657,755621841,cliente657@example.com,Rio de Janeiro,2026-06-21
+658,Cliente 658,903734960,cliente658@example.com,Belo Horizonte,2025-09-28
+659,Cliente 659,673390109,cliente659@example.com,Sao Paulo,2025-11-06
+660,Cliente 660,968253265,cliente660@example.com,Belo Horizonte,2025-09-08
+661,Cliente 661,494966219,cliente661@example.com,Curitiba,2026-01-12
+662,Cliente 662,595725097,cliente662@example.com,Rio de Janeiro,2026-07-04
+663,Cliente 663,510032406,cliente663@example.com,Curitiba,2026-02-26
+664,Cliente 664,549533634,cliente664@example.com,Sao Paulo,2025-09-11
+665,Cliente 665,960345542,cliente665@example.com,Curitiba,2025-08-10
+666,Cliente 666,368438908,cliente666@example.com,Brasilia,2026-04-25
+667,Cliente 667,616030284,cliente667@example.com,Rio de Janeiro,2026-03-11
+668,Cliente 668,210154881,cliente668@example.com,Curitiba,2025-08-03
+669,Cliente 669,406084084,cliente669@example.com,Brasilia,2026-06-26
+670,Cliente 670,272134062,cliente670@example.com,Rio de Janeiro,2026-01-17
+671,Cliente 671,651208305,cliente671@example.com,Sao Paulo,2026-01-10
+672,Cliente 672,198476695,cliente672@example.com,Sao Paulo,2026-01-17
+673,Cliente 673,475364113,cliente673@example.com,Brasilia,2025-12-30
+674,Cliente 674,157184151,cliente674@example.com,Belo Horizonte,2026-02-13
+675,Cliente 675,501538092,cliente675@example.com,Sao Paulo,2025-12-15
+676,Cliente 676,187623171,cliente676@example.com,Rio de Janeiro,2025-09-23
+677,Cliente 677,130266145,cliente677@example.com,Rio de Janeiro,2025-07-21
+678,Cliente 678,867407868,cliente678@example.com,Rio de Janeiro,2025-08-14
+679,Cliente 679,247746438,cliente679@example.com,Brasilia,2025-10-25
+680,Cliente 680,990949719,cliente680@example.com,Belo Horizonte,2026-05-23
+681,Cliente 681,992398092,cliente681@example.com,Sao Paulo,2026-06-24
+682,Cliente 682,857563699,cliente682@example.com,Belo Horizonte,2026-01-16
+683,Cliente 683,760725160,cliente683@example.com,Brasilia,2025-07-11
+684,Cliente 684,120405269,cliente684@example.com,Rio de Janeiro,2025-09-19
+685,Cliente 685,996534803,cliente685@example.com,Sao Paulo,2026-03-08
+686,Cliente 686,880862406,cliente686@example.com,Curitiba,2026-02-26
+687,Cliente 687,554466340,cliente687@example.com,Brasilia,2026-07-03
+688,Cliente 688,409346714,cliente688@example.com,Sao Paulo,2025-11-02
+689,Cliente 689,230833665,cliente689@example.com,Brasilia,2025-10-01
+690,Cliente 690,550784243,cliente690@example.com,Curitiba,2026-01-21
+691,Cliente 691,167438668,cliente691@example.com,Brasilia,2026-02-11
+692,Cliente 692,740743666,cliente692@example.com,Curitiba,2025-06-09
+693,Cliente 693,778556450,cliente693@example.com,Curitiba,2026-03-22
+694,Cliente 694,359779090,cliente694@example.com,Sao Paulo,2025-10-28
+695,Cliente 695,560891752,cliente695@example.com,Brasilia,2026-04-11
+696,Cliente 696,478833337,cliente696@example.com,Sao Paulo,2026-03-20
+697,Cliente 697,547286055,cliente697@example.com,Sao Paulo,2026-05-07
+698,Cliente 698,817490291,cliente698@example.com,Brasilia,2026-02-24
+699,Cliente 699,487195336,cliente699@example.com,Brasilia,2026-02-25
+700,Cliente 700,684203557,cliente700@example.com,Curitiba,2026-02-15
+701,Cliente 701,695016134,cliente701@example.com,Brasilia,2025-12-17
+702,Cliente 702,604803700,cliente702@example.com,Brasilia,2026-04-22
+703,Cliente 703,515410649,cliente703@example.com,Rio de Janeiro,2025-10-08
+704,Cliente 704,902425085,cliente704@example.com,Brasilia,2025-11-30
+705,Cliente 705,946666926,cliente705@example.com,Brasilia,2025-11-24
+706,Cliente 706,358906986,cliente706@example.com,Brasilia,2026-07-01
+707,Cliente 707,724813934,cliente707@example.com,Rio de Janeiro,2025-08-08
+708,Cliente 708,147605080,cliente708@example.com,Rio de Janeiro,2026-03-07
+709,Cliente 709,463512350,cliente709@example.com,Sao Paulo,2026-07-04
+710,Cliente 710,835172306,cliente710@example.com,Belo Horizonte,2026-05-23
+711,Cliente 711,613818935,cliente711@example.com,Sao Paulo,2025-08-09
+712,Cliente 712,167753684,cliente712@example.com,Belo Horizonte,2025-06-19
+713,Cliente 713,415081566,cliente713@example.com,Sao Paulo,2025-06-23
+714,Cliente 714,949447049,cliente714@example.com,Sao Paulo,2025-06-22
+715,Cliente 715,438868427,cliente715@example.com,Rio de Janeiro,2026-02-19
+716,Cliente 716,527589822,cliente716@example.com,Curitiba,2026-01-29
+717,Cliente 717,371993587,cliente717@example.com,Brasilia,2026-06-21
+718,Cliente 718,794604127,cliente718@example.com,Sao Paulo,2025-10-25
+719,Cliente 719,483298103,cliente719@example.com,Brasilia,2026-05-02
+720,Cliente 720,456401418,cliente720@example.com,Rio de Janeiro,2025-08-03
+721,Cliente 721,958287383,cliente721@example.com,Rio de Janeiro,2026-01-10
+722,Cliente 722,529520110,cliente722@example.com,Belo Horizonte,2025-12-15
+723,Cliente 723,464037804,cliente723@example.com,Sao Paulo,2026-02-10
+724,Cliente 724,843102880,cliente724@example.com,Belo Horizonte,2025-12-06
+725,Cliente 725,956084565,cliente725@example.com,Curitiba,2025-10-15
+726,Cliente 726,960226208,cliente726@example.com,Brasilia,2026-06-08
+727,Cliente 727,555803043,cliente727@example.com,Brasilia,2026-01-07
+728,Cliente 728,746879296,cliente728@example.com,Sao Paulo,2026-03-07
+729,Cliente 729,415429295,cliente729@example.com,Rio de Janeiro,2025-07-23
+730,Cliente 730,185973340,cliente730@example.com,Rio de Janeiro,2026-05-05
+731,Cliente 731,417440983,cliente731@example.com,Rio de Janeiro,2026-01-15
+732,Cliente 732,747060047,cliente732@example.com,Belo Horizonte,2025-08-25
+733,Cliente 733,840629322,cliente733@example.com,Belo Horizonte,2025-11-27
+734,Cliente 734,580101819,cliente734@example.com,Brasilia,2026-06-08
+735,Cliente 735,478557676,cliente735@example.com,Curitiba,2026-01-09
+736,Cliente 736,394801573,cliente736@example.com,Brasilia,2025-07-09
+737,Cliente 737,820678212,cliente737@example.com,Belo Horizonte,2025-12-04
+738,Cliente 738,650921917,cliente738@example.com,Sao Paulo,2025-06-16
+739,Cliente 739,253308283,cliente739@example.com,Curitiba,2026-05-14
+740,Cliente 740,938927341,cliente740@example.com,Belo Horizonte,2025-06-18
+741,Cliente 741,235538456,cliente741@example.com,Brasilia,2025-09-29
+742,Cliente 742,935924516,cliente742@example.com,Rio de Janeiro,2025-12-03
+743,Cliente 743,511086777,cliente743@example.com,Curitiba,2025-06-17
+744,Cliente 744,749715626,cliente744@example.com,Sao Paulo,2026-05-14
+745,Cliente 745,583100677,cliente745@example.com,Rio de Janeiro,2025-12-08
+746,Cliente 746,576676179,cliente746@example.com,Brasilia,2026-03-21
+747,Cliente 747,247848992,cliente747@example.com,Curitiba,2025-12-05
+748,Cliente 748,527385805,cliente748@example.com,Rio de Janeiro,2026-04-29
+749,Cliente 749,399240862,cliente749@example.com,Sao Paulo,2025-07-29
+750,Cliente 750,127824235,cliente750@example.com,Sao Paulo,2026-02-11
+751,Cliente 751,655924752,cliente751@example.com,Belo Horizonte,2026-03-15
+752,Cliente 752,226444910,cliente752@example.com,Rio de Janeiro,2026-07-02
+753,Cliente 753,379484009,cliente753@example.com,Belo Horizonte,2025-09-18
+754,Cliente 754,756998124,cliente754@example.com,Rio de Janeiro,2026-05-22
+755,Cliente 755,627422192,cliente755@example.com,Sao Paulo,2025-08-02
+756,Cliente 756,245737277,cliente756@example.com,Brasilia,2026-01-18
+757,Cliente 757,285388355,cliente757@example.com,Belo Horizonte,2025-07-15
+758,Cliente 758,970281936,cliente758@example.com,Rio de Janeiro,2026-05-08
+759,Cliente 759,473045064,cliente759@example.com,Brasilia,2026-03-09
+760,Cliente 760,682152066,cliente760@example.com,Rio de Janeiro,2025-11-01
+761,Cliente 761,269119969,cliente761@example.com,Sao Paulo,2025-12-03
+762,Cliente 762,646272321,cliente762@example.com,Sao Paulo,2025-08-02
+763,Cliente 763,315801027,cliente763@example.com,Sao Paulo,2025-09-30
+764,Cliente 764,948656610,cliente764@example.com,Belo Horizonte,2025-06-14
+765,Cliente 765,487509692,cliente765@example.com,Curitiba,2026-03-21
+766,Cliente 766,496115351,cliente766@example.com,Belo Horizonte,2026-03-10
+767,Cliente 767,239340792,cliente767@example.com,Curitiba,2025-07-15
+768,Cliente 768,170596494,cliente768@example.com,Rio de Janeiro,2025-12-21
+769,Cliente 769,869801588,cliente769@example.com,Belo Horizonte,2026-02-25
+770,Cliente 770,541087900,cliente770@example.com,Belo Horizonte,2026-03-22
+771,Cliente 771,179189225,cliente771@example.com,Sao Paulo,2025-11-10
+772,Cliente 772,789705810,cliente772@example.com,Brasilia,2026-01-17
+773,Cliente 773,600184588,cliente773@example.com,Curitiba,2025-11-24
+774,Cliente 774,237798236,cliente774@example.com,Curitiba,2026-04-24
+775,Cliente 775,731130400,cliente775@example.com,Sao Paulo,2026-06-29
+776,Cliente 776,238548086,cliente776@example.com,Belo Horizonte,2026-02-13
+777,Cliente 777,159499094,cliente777@example.com,Brasilia,2026-02-21
+778,Cliente 778,264299106,cliente778@example.com,Rio de Janeiro,2025-08-24
+779,Cliente 779,273910700,cliente779@example.com,Rio de Janeiro,2026-05-30
+780,Cliente 780,342096876,cliente780@example.com,Rio de Janeiro,2026-02-21
+781,Cliente 781,404994549,cliente781@example.com,Brasilia,2025-10-07
+782,Cliente 782,310777576,cliente782@example.com,Curitiba,2025-10-19
+783,Cliente 783,234400576,cliente783@example.com,Rio de Janeiro,2026-04-11
+784,Cliente 784,672817675,cliente784@example.com,Brasilia,2026-02-13
+785,Cliente 785,788255012,cliente785@example.com,Sao Paulo,2026-03-31
+786,Cliente 786,723464439,cliente786@example.com,Sao Paulo,2025-08-27
+787,Cliente 787,807309035,cliente787@example.com,Curitiba,2026-06-04
+788,Cliente 788,749762955,cliente788@example.com,Rio de Janeiro,2026-03-16
+789,Cliente 789,144232045,cliente789@example.com,Brasilia,2025-07-12
+790,Cliente 790,148814238,cliente790@example.com,Curitiba,2025-10-14
+791,Cliente 791,799145494,cliente791@example.com,Sao Paulo,2026-06-28
+792,Cliente 792,714327645,cliente792@example.com,Belo Horizonte,2026-04-13
+793,Cliente 793,786111573,cliente793@example.com,Brasilia,2026-02-10
+794,Cliente 794,773412230,cliente794@example.com,Curitiba,2025-10-27
+795,Cliente 795,789242701,cliente795@example.com,Rio de Janeiro,2026-02-03
+796,Cliente 796,362935648,cliente796@example.com,Belo Horizonte,2025-10-31
+797,Cliente 797,586989309,cliente797@example.com,Brasilia,2026-05-19
+798,Cliente 798,164331134,cliente798@example.com,Sao Paulo,2026-01-12
+799,Cliente 799,546270451,cliente799@example.com,Belo Horizonte,2026-01-24
+800,Cliente 800,319068042,cliente800@example.com,Rio de Janeiro,2026-04-07
+801,Cliente 801,254263081,cliente801@example.com,Rio de Janeiro,2026-06-03
+802,Cliente 802,442863363,cliente802@example.com,Rio de Janeiro,2025-12-22
+803,Cliente 803,240409084,cliente803@example.com,Rio de Janeiro,2026-02-19
+804,Cliente 804,703068400,cliente804@example.com,Brasilia,2025-11-11
+805,Cliente 805,359564054,cliente805@example.com,Belo Horizonte,2025-08-02
+806,Cliente 806,387195524,cliente806@example.com,Belo Horizonte,2025-10-05
+807,Cliente 807,251266214,cliente807@example.com,Brasilia,2025-06-26
+808,Cliente 808,411612760,cliente808@example.com,Belo Horizonte,2026-04-12
+809,Cliente 809,548968760,cliente809@example.com,Sao Paulo,2025-08-21
+810,Cliente 810,973465185,cliente810@example.com,Rio de Janeiro,2026-03-23
+811,Cliente 811,874305759,cliente811@example.com,Rio de Janeiro,2025-09-06
+812,Cliente 812,919395339,cliente812@example.com,Sao Paulo,2026-02-11
+813,Cliente 813,652681586,cliente813@example.com,Belo Horizonte,2026-02-11
+814,Cliente 814,431292818,cliente814@example.com,Belo Horizonte,2025-06-12
+815,Cliente 815,196689473,cliente815@example.com,Belo Horizonte,2026-02-14
+816,Cliente 816,590947659,cliente816@example.com,Sao Paulo,2025-09-19
+817,Cliente 817,726360971,cliente817@example.com,Rio de Janeiro,2025-06-25
+818,Cliente 818,154267347,cliente818@example.com,Rio de Janeiro,2026-02-09
+819,Cliente 819,741580895,cliente819@example.com,Belo Horizonte,2025-10-25
+820,Cliente 820,676267306,cliente820@example.com,Brasilia,2025-07-26
+821,Cliente 821,562705171,cliente821@example.com,Sao Paulo,2025-10-14
+822,Cliente 822,881155839,cliente822@example.com,Rio de Janeiro,2026-06-27
+823,Cliente 823,532990767,cliente823@example.com,Rio de Janeiro,2025-06-24
+824,Cliente 824,530121245,cliente824@example.com,Brasilia,2026-03-19
+825,Cliente 825,703246271,cliente825@example.com,Sao Paulo,2025-12-03
+826,Cliente 826,694018597,cliente826@example.com,Rio de Janeiro,2025-07-08
+827,Cliente 827,514838889,cliente827@example.com,Curitiba,2026-01-17
+828,Cliente 828,920772671,cliente828@example.com,Curitiba,2025-10-22
+829,Cliente 829,986171278,cliente829@example.com,Curitiba,2026-05-15
+830,Cliente 830,756102581,cliente830@example.com,Brasilia,2025-08-05
+831,Cliente 831,203810954,cliente831@example.com,Belo Horizonte,2025-12-09
+832,Cliente 832,953514394,cliente832@example.com,Rio de Janeiro,2026-03-13
+833,Cliente 833,492566853,cliente833@example.com,Sao Paulo,2025-09-10
+834,Cliente 834,746889670,cliente834@example.com,Curitiba,2025-12-23
+835,Cliente 835,636954564,cliente835@example.com,Brasilia,2025-06-24
+836,Cliente 836,141783553,cliente836@example.com,Sao Paulo,2026-06-01
+837,Cliente 837,457599735,cliente837@example.com,Belo Horizonte,2026-02-21
+838,Cliente 838,590687732,cliente838@example.com,Sao Paulo,2026-04-07
+839,Cliente 839,653520069,cliente839@example.com,Sao Paulo,2025-11-15
+840,Cliente 840,758276886,cliente840@example.com,Rio de Janeiro,2025-08-23
+841,Cliente 841,521931770,cliente841@example.com,Curitiba,2026-06-14
+842,Cliente 842,421300425,cliente842@example.com,Curitiba,2025-11-20
+843,Cliente 843,644725317,cliente843@example.com,Curitiba,2026-02-28
+844,Cliente 844,625968839,cliente844@example.com,Curitiba,2025-11-01
+845,Cliente 845,609912042,cliente845@example.com,Brasilia,2025-12-06
+846,Cliente 846,455665802,cliente846@example.com,Brasilia,2025-12-31
+847,Cliente 847,726745401,cliente847@example.com,Rio de Janeiro,2026-06-07
+848,Cliente 848,838781242,cliente848@example.com,Brasilia,2026-04-02
+849,Cliente 849,609587361,cliente849@example.com,Rio de Janeiro,2026-05-02
+850,Cliente 850,940636753,cliente850@example.com,Curitiba,2026-03-23
+851,Cliente 851,344322679,cliente851@example.com,Brasilia,2026-03-26
+852,Cliente 852,615877957,cliente852@example.com,Sao Paulo,2026-02-24
+853,Cliente 853,775410705,cliente853@example.com,Curitiba,2026-07-02
+854,Cliente 854,508226265,cliente854@example.com,Sao Paulo,2026-05-15
+855,Cliente 855,360056579,cliente855@example.com,Brasilia,2026-03-21
+856,Cliente 856,852178601,cliente856@example.com,Brasilia,2025-09-06
+857,Cliente 857,120333847,cliente857@example.com,Belo Horizonte,2025-11-08
+858,Cliente 858,549661921,cliente858@example.com,Sao Paulo,2025-12-29
+859,Cliente 859,841419015,cliente859@example.com,Sao Paulo,2025-12-28
+860,Cliente 860,638824588,cliente860@example.com,Curitiba,2026-01-28
+861,Cliente 861,890099255,cliente861@example.com,Brasilia,2026-05-28
+862,Cliente 862,248264937,cliente862@example.com,Curitiba,2025-09-15
+863,Cliente 863,702247585,cliente863@example.com,Rio de Janeiro,2026-05-06
+864,Cliente 864,613646933,cliente864@example.com,Curitiba,2025-12-10
+865,Cliente 865,436889280,cliente865@example.com,Sao Paulo,2026-01-22
+866,Cliente 866,672440825,cliente866@example.com,Rio de Janeiro,2026-03-07
+867,Cliente 867,480412754,cliente867@example.com,Rio de Janeiro,2026-04-09
+868,Cliente 868,619884429,cliente868@example.com,Sao Paulo,2025-10-05
+869,Cliente 869,399580835,cliente869@example.com,Curitiba,2025-10-31
+870,Cliente 870,341449138,cliente870@example.com,Rio de Janeiro,2026-06-30
+871,Cliente 871,410315830,cliente871@example.com,Sao Paulo,2026-05-20
+872,Cliente 872,856975382,cliente872@example.com,Belo Horizonte,2025-11-10
+873,Cliente 873,615185000,cliente873@example.com,Rio de Janeiro,2026-03-14
+874,Cliente 874,954059995,cliente874@example.com,Rio de Janeiro,2025-10-26
+875,Cliente 875,230861323,cliente875@example.com,Curitiba,2026-05-13
+876,Cliente 876,683246764,cliente876@example.com,Belo Horizonte,2025-12-20
+877,Cliente 877,978726109,cliente877@example.com,Rio de Janeiro,2026-07-01
+878,Cliente 878,963949678,cliente878@example.com,Sao Paulo,2025-10-27
+879,Cliente 879,145168545,cliente879@example.com,Rio de Janeiro,2026-06-01
+880,Cliente 880,184857208,cliente880@example.com,Rio de Janeiro,2026-01-13
+881,Cliente 881,804344630,cliente881@example.com,Rio de Janeiro,2026-06-18
+882,Cliente 882,614407444,cliente882@example.com,Sao Paulo,2025-09-12
+883,Cliente 883,989006374,cliente883@example.com,Curitiba,2025-10-17
+884,Cliente 884,703462253,cliente884@example.com,Rio de Janeiro,2025-08-10
+885,Cliente 885,217281149,cliente885@example.com,Curitiba,2026-06-15
+886,Cliente 886,730104453,cliente886@example.com,Sao Paulo,2025-10-03
+887,Cliente 887,154508960,cliente887@example.com,Curitiba,2025-09-24
+888,Cliente 888,784987769,cliente888@example.com,Sao Paulo,2025-06-27
+889,Cliente 889,207586738,cliente889@example.com,Belo Horizonte,2025-11-17
+890,Cliente 890,870257350,cliente890@example.com,Belo Horizonte,2025-07-22
+891,Cliente 891,831424323,cliente891@example.com,Sao Paulo,2025-06-03
+892,Cliente 892,690936560,cliente892@example.com,Sao Paulo,2025-12-26
+893,Cliente 893,801038300,cliente893@example.com,Belo Horizonte,2026-01-31
+894,Cliente 894,798510601,cliente894@example.com,Sao Paulo,2026-06-23
+895,Cliente 895,408427014,cliente895@example.com,Rio de Janeiro,2025-10-25
+896,Cliente 896,793527609,cliente896@example.com,Brasilia,2026-06-29
+897,Cliente 897,196057712,cliente897@example.com,Curitiba,2025-09-27
+898,Cliente 898,674615376,cliente898@example.com,Brasilia,2025-08-29
+899,Cliente 899,548700579,cliente899@example.com,Sao Paulo,2025-06-19
+900,Cliente 900,997866344,cliente900@example.com,Belo Horizonte,2026-02-09
+901,Cliente 901,300050585,cliente901@example.com,Rio de Janeiro,2025-06-20
+902,Cliente 902,109950544,cliente902@example.com,Rio de Janeiro,2026-03-18
+903,Cliente 903,747233283,cliente903@example.com,Brasilia,2025-11-19
+904,Cliente 904,405545745,cliente904@example.com,Belo Horizonte,2026-04-25
+905,Cliente 905,683364453,cliente905@example.com,Curitiba,2026-02-08
+906,Cliente 906,244096091,cliente906@example.com,Curitiba,2026-01-26
+907,Cliente 907,392956587,cliente907@example.com,Sao Paulo,2025-07-28
+908,Cliente 908,455069350,cliente908@example.com,Sao Paulo,2026-06-10
+909,Cliente 909,592755658,cliente909@example.com,Rio de Janeiro,2026-06-03
+910,Cliente 910,299929730,cliente910@example.com,Brasilia,2026-06-13
+911,Cliente 911,461971444,cliente911@example.com,Rio de Janeiro,2026-03-18
+912,Cliente 912,824132709,cliente912@example.com,Sao Paulo,2025-08-29
+913,Cliente 913,756007396,cliente913@example.com,Belo Horizonte,2026-01-05
+914,Cliente 914,653278397,cliente914@example.com,Rio de Janeiro,2025-07-15
+915,Cliente 915,530391423,cliente915@example.com,Brasilia,2025-09-03
+916,Cliente 916,250980852,cliente916@example.com,Belo Horizonte,2025-11-13
+917,Cliente 917,366338529,cliente917@example.com,Brasilia,2025-10-12
+918,Cliente 918,511859868,cliente918@example.com,Sao Paulo,2026-01-15
+919,Cliente 919,909340042,cliente919@example.com,Rio de Janeiro,2025-11-16
+920,Cliente 920,424211872,cliente920@example.com,Curitiba,2026-06-06
+921,Cliente 921,715122372,cliente921@example.com,Brasilia,2025-10-12
+922,Cliente 922,801887172,cliente922@example.com,Rio de Janeiro,2026-05-21
+923,Cliente 923,353727962,cliente923@example.com,Brasilia,2026-05-08
+924,Cliente 924,226942964,cliente924@example.com,Belo Horizonte,2025-11-05
+925,Cliente 925,271494637,cliente925@example.com,Belo Horizonte,2026-05-18
+926,Cliente 926,639577241,cliente926@example.com,Rio de Janeiro,2026-05-20
+927,Cliente 927,226074193,cliente927@example.com,Rio de Janeiro,2025-12-06
+928,Cliente 928,759949050,cliente928@example.com,Sao Paulo,2025-09-21
+929,Cliente 929,243418388,cliente929@example.com,Belo Horizonte,2025-08-18
+930,Cliente 930,588529624,cliente930@example.com,Curitiba,2025-12-09
+931,Cliente 931,546510829,cliente931@example.com,Curitiba,2026-01-28
+932,Cliente 932,913198930,cliente932@example.com,Curitiba,2026-05-07
+933,Cliente 933,986485022,cliente933@example.com,Sao Paulo,2026-06-26
+934,Cliente 934,365713980,cliente934@example.com,Curitiba,2025-07-12
+935,Cliente 935,664258474,cliente935@example.com,Belo Horizonte,2026-02-26
+936,Cliente 936,855663125,cliente936@example.com,Rio de Janeiro,2025-07-10
+937,Cliente 937,705771555,cliente937@example.com,Brasilia,2025-07-02
+938,Cliente 938,989889367,cliente938@example.com,Curitiba,2026-02-14
+939,Cliente 939,317064188,cliente939@example.com,Curitiba,2026-03-02
+940,Cliente 940,260902774,cliente940@example.com,Sao Paulo,2025-11-15
+941,Cliente 941,658712474,cliente941@example.com,Belo Horizonte,2025-07-30
+942,Cliente 942,830461452,cliente942@example.com,Sao Paulo,2026-06-03
+943,Cliente 943,726150048,cliente943@example.com,Belo Horizonte,2025-07-17
+944,Cliente 944,648011361,cliente944@example.com,Belo Horizonte,2025-06-29
+945,Cliente 945,586869229,cliente945@example.com,Sao Paulo,2026-02-18
+946,Cliente 946,546058739,cliente946@example.com,Belo Horizonte,2026-03-16
+947,Cliente 947,161994392,cliente947@example.com,Curitiba,2026-01-23
+948,Cliente 948,822378827,cliente948@example.com,Rio de Janeiro,2026-06-06
+949,Cliente 949,123375849,cliente949@example.com,Belo Horizonte,2025-10-09
+950,Cliente 950,976659977,cliente950@example.com,Brasilia,2026-06-17
+951,Cliente 951,333969748,cliente951@example.com,Curitiba,2025-07-08
+952,Cliente 952,148629555,cliente952@example.com,Belo Horizonte,2025-11-24
+953,Cliente 953,852032540,cliente953@example.com,Brasilia,2026-03-05
+954,Cliente 954,164698991,cliente954@example.com,Brasilia,2026-01-28
+955,Cliente 955,134075063,cliente955@example.com,Rio de Janeiro,2025-12-27
+956,Cliente 956,293253475,cliente956@example.com,Sao Paulo,2026-06-28
+957,Cliente 957,788832222,cliente957@example.com,Belo Horizonte,2025-12-09
+958,Cliente 958,510684364,cliente958@example.com,Belo Horizonte,2025-12-11
+959,Cliente 959,503346325,cliente959@example.com,Brasilia,2026-05-16
+960,Cliente 960,810594320,cliente960@example.com,Curitiba,2025-08-08
+961,Cliente 961,801726890,cliente961@example.com,Rio de Janeiro,2025-07-31
+962,Cliente 962,291634595,cliente962@example.com,Curitiba,2025-12-19
+963,Cliente 963,667840357,cliente963@example.com,Sao Paulo,2026-06-08
+964,Cliente 964,339111798,cliente964@example.com,Brasilia,2026-06-23
+965,Cliente 965,124411864,cliente965@example.com,Rio de Janeiro,2026-01-24
+966,Cliente 966,823164961,cliente966@example.com,Curitiba,2026-01-04
+967,Cliente 967,671159367,cliente967@example.com,Belo Horizonte,2025-09-26
+968,Cliente 968,365764028,cliente968@example.com,Belo Horizonte,2025-11-25
+969,Cliente 969,266560311,cliente969@example.com,Rio de Janeiro,2025-09-05
+970,Cliente 970,878488534,cliente970@example.com,Brasilia,2025-06-17
+971,Cliente 971,969170578,cliente971@example.com,Belo Horizonte,2026-04-11
+972,Cliente 972,922543647,cliente972@example.com,Brasilia,2025-10-02
+973,Cliente 973,321278458,cliente973@example.com,Brasilia,2025-07-22
+974,Cliente 974,737742679,cliente974@example.com,Brasilia,2026-01-15
+975,Cliente 975,741866641,cliente975@example.com,Brasilia,2025-10-04
+976,Cliente 976,895149930,cliente976@example.com,Brasilia,2025-12-23
+977,Cliente 977,571332733,cliente977@example.com,Sao Paulo,2026-03-04
+978,Cliente 978,333291033,cliente978@example.com,Brasilia,2025-08-11
+979,Cliente 979,641054044,cliente979@example.com,Rio de Janeiro,2025-09-28
+980,Cliente 980,975943821,cliente980@example.com,Curitiba,2025-11-11
+981,Cliente 981,720058859,cliente981@example.com,Curitiba,2026-07-01
+982,Cliente 982,822125631,cliente982@example.com,Rio de Janeiro,2025-09-30
+983,Cliente 983,424017094,cliente983@example.com,Sao Paulo,2026-05-05
+984,Cliente 984,659689063,cliente984@example.com,Sao Paulo,2025-12-29
+985,Cliente 985,422660441,cliente985@example.com,Rio de Janeiro,2025-07-02
+986,Cliente 986,697771523,cliente986@example.com,Curitiba,2026-06-12
+987,Cliente 987,288047830,cliente987@example.com,Belo Horizonte,2026-03-12
+988,Cliente 988,632168774,cliente988@example.com,Brasilia,2025-11-24
+989,Cliente 989,790755362,cliente989@example.com,Belo Horizonte,2026-02-24
+990,Cliente 990,442238518,cliente990@example.com,Belo Horizonte,2025-12-27
+991,Cliente 991,260221190,cliente991@example.com,Rio de Janeiro,2025-12-10
+992,Cliente 992,297438548,cliente992@example.com,Curitiba,2026-01-29
+993,Cliente 993,358737619,cliente993@example.com,Sao Paulo,2025-11-01
+994,Cliente 994,859754807,cliente994@example.com,Sao Paulo,2026-01-24
+995,Cliente 995,161873231,cliente995@example.com,Curitiba,2025-12-29
+996,Cliente 996,547221915,cliente996@example.com,Curitiba,2026-02-27
+997,Cliente 997,243980993,cliente997@example.com,Belo Horizonte,2025-10-03
+998,Cliente 998,373799489,cliente998@example.com,Sao Paulo,2025-11-17
+999,Cliente 999,794395127,cliente999@example.com,Brasilia,2026-01-17
+1000,Cliente 1000,498441427,cliente1000@example.com,Brasilia,2026-03-02
+1001,Cliente 1001,878016905,cliente1001@example.com,Sao Paulo,2025-06-27
+1002,Cliente 1002,388258432,cliente1002@example.com,Belo Horizonte,2026-05-11
+1003,Cliente 1003,749580994,cliente1003@example.com,Curitiba,2025-06-21
+1004,Cliente 1004,178151583,cliente1004@example.com,Sao Paulo,2026-06-25
+1005,Cliente 1005,730913181,cliente1005@example.com,Curitiba,2025-09-20
+1006,Cliente 1006,614745610,cliente1006@example.com,Sao Paulo,2025-11-18
+1007,Cliente 1007,425545658,cliente1007@example.com,Brasilia,2025-09-17
+1008,Cliente 1008,304036387,cliente1008@example.com,Brasilia,2026-06-18
+1009,Cliente 1009,909956465,cliente1009@example.com,Belo Horizonte,2025-10-03
+1010,Cliente 1010,846923032,cliente1010@example.com,Curitiba,2026-05-27
+1011,Cliente 1011,319594317,cliente1011@example.com,Belo Horizonte,2025-10-01
+1012,Cliente 1012,692790631,cliente1012@example.com,Rio de Janeiro,2026-07-03
+1013,Cliente 1013,403932500,cliente1013@example.com,Belo Horizonte,2026-01-25
+1014,Cliente 1014,673002461,cliente1014@example.com,Rio de Janeiro,2025-11-05
+1015,Cliente 1015,380849661,cliente1015@example.com,Rio de Janeiro,2026-02-18
+1016,Cliente 1016,633947427,cliente1016@example.com,Belo Horizonte,2025-07-21
+1017,Cliente 1017,962017778,cliente1017@example.com,Belo Horizonte,2026-06-25
+1018,Cliente 1018,443847870,cliente1018@example.com,Sao Paulo,2025-12-07
+1019,Cliente 1019,435997460,cliente1019@example.com,Belo Horizonte,2025-06-24
+1020,Cliente 1020,704006325,cliente1020@example.com,Sao Paulo,2026-06-15
+1021,Cliente 1021,256683320,cliente1021@example.com,Brasilia,2025-10-12
+1022,Cliente 1022,694113766,cliente1022@example.com,Curitiba,2026-03-24
+1023,Cliente 1023,873106931,cliente1023@example.com,Belo Horizonte,2025-10-30
+1024,Cliente 1024,263650505,cliente1024@example.com,Sao Paulo,2025-11-16
+1025,Cliente 1025,346980616,cliente1025@example.com,Belo Horizonte,2026-03-19
+1026,Cliente 1026,994816400,cliente1026@example.com,Sao Paulo,2026-02-11
+1027,Cliente 1027,691247918,cliente1027@example.com,Rio de Janeiro,2025-10-10
+1028,Cliente 1028,919652226,cliente1028@example.com,Belo Horizonte,2026-06-06
+1029,Cliente 1029,789014168,cliente1029@example.com,Belo Horizonte,2026-01-22
+1030,Cliente 1030,280639501,cliente1030@example.com,Rio de Janeiro,2025-08-26
+1031,Cliente 1031,250279322,cliente1031@example.com,Curitiba,2026-02-06
+1032,Cliente 1032,297619784,cliente1032@example.com,Curitiba,2026-04-25
+1033,Cliente 1033,163063063,cliente1033@example.com,Curitiba,2025-06-18
+1034,Cliente 1034,179811669,cliente1034@example.com,Brasilia,2026-06-27
+1035,Cliente 1035,106854580,cliente1035@example.com,Belo Horizonte,2025-08-10
+1036,Cliente 1036,777210736,cliente1036@example.com,Sao Paulo,2025-07-05
+1037,Cliente 1037,859317542,cliente1037@example.com,Sao Paulo,2025-06-05
+1038,Cliente 1038,334848459,cliente1038@example.com,Curitiba,2026-01-20
+1039,Cliente 1039,500721199,cliente1039@example.com,Brasilia,2026-04-13
+1040,Cliente 1040,784755860,cliente1040@example.com,Curitiba,2026-02-03
+1041,Cliente 1041,807901168,cliente1041@example.com,Belo Horizonte,2025-06-09
+1042,Cliente 1042,107099962,cliente1042@example.com,Curitiba,2026-03-10
+1043,Cliente 1043,541671360,cliente1043@example.com,Brasilia,2025-06-09
+1044,Cliente 1044,668457864,cliente1044@example.com,Rio de Janeiro,2026-03-02
+1045,Cliente 1045,407829477,cliente1045@example.com,Brasilia,2026-02-13
+1046,Cliente 1046,973120912,cliente1046@example.com,Belo Horizonte,2025-08-31
+1047,Cliente 1047,214908010,cliente1047@example.com,Brasilia,2026-02-24
+1048,Cliente 1048,259877461,cliente1048@example.com,Sao Paulo,2025-09-07
+1049,Cliente 1049,765484610,cliente1049@example.com,Curitiba,2025-10-08
+1050,Cliente 1050,975329786,cliente1050@example.com,Rio de Janeiro,2025-10-15
+1051,Cliente 1051,953556386,cliente1051@example.com,Belo Horizonte,2025-07-11
+1052,Cliente 1052,500561082,cliente1052@example.com,Belo Horizonte,2026-01-22
+1053,Cliente 1053,706666479,cliente1053@example.com,Sao Paulo,2026-05-23
+1054,Cliente 1054,342512383,cliente1054@example.com,Rio de Janeiro,2026-05-17
+1055,Cliente 1055,989124880,cliente1055@example.com,Brasilia,2026-05-01
+1056,Cliente 1056,797818850,cliente1056@example.com,Brasilia,2025-07-18
+1057,Cliente 1057,535164258,cliente1057@example.com,Belo Horizonte,2025-12-11
+1058,Cliente 1058,693458652,cliente1058@example.com,Belo Horizonte,2025-06-29
+1059,Cliente 1059,783703040,cliente1059@example.com,Brasilia,2026-05-26
+1060,Cliente 1060,284021712,cliente1060@example.com,Brasilia,2026-02-11
+1061,Cliente 1061,565906941,cliente1061@example.com,Rio de Janeiro,2026-03-17
+1062,Cliente 1062,202393989,cliente1062@example.com,Curitiba,2025-06-22
+1063,Cliente 1063,346709900,cliente1063@example.com,Sao Paulo,2026-05-21
+1064,Cliente 1064,708579840,cliente1064@example.com,Belo Horizonte,2025-10-17
+1065,Cliente 1065,149995533,cliente1065@example.com,Brasilia,2026-05-17
+1066,Cliente 1066,401048226,cliente1066@example.com,Curitiba,2026-03-16
+1067,Cliente 1067,806639422,cliente1067@example.com,Brasilia,2025-08-31
+1068,Cliente 1068,437675369,cliente1068@example.com,Brasilia,2025-09-15
+1069,Cliente 1069,730325223,cliente1069@example.com,Sao Paulo,2026-06-21
+1070,Cliente 1070,981209973,cliente1070@example.com,Belo Horizonte,2025-07-10
+1071,Cliente 1071,421346113,cliente1071@example.com,Sao Paulo,2026-03-16
+1072,Cliente 1072,358205053,cliente1072@example.com,Curitiba,2025-12-17
+1073,Cliente 1073,826960759,cliente1073@example.com,Curitiba,2025-11-17
+1074,Cliente 1074,512151733,cliente1074@example.com,Sao Paulo,2026-05-19
+1075,Cliente 1075,877564713,cliente1075@example.com,Brasilia,2026-02-12
+1076,Cliente 1076,900427880,cliente1076@example.com,Rio de Janeiro,2025-06-28
+1077,Cliente 1077,204889313,cliente1077@example.com,Belo Horizonte,2025-09-27
+1078,Cliente 1078,181623972,cliente1078@example.com,Rio de Janeiro,2026-04-06
+1079,Cliente 1079,925713533,cliente1079@example.com,Curitiba,2026-04-01
+1080,Cliente 1080,525956648,cliente1080@example.com,Rio de Janeiro,2025-06-16
+1081,Cliente 1081,780884334,cliente1081@example.com,Rio de Janeiro,2026-01-17
+1082,Cliente 1082,626781451,cliente1082@example.com,Sao Paulo,2025-11-30
+1083,Cliente 1083,693819730,cliente1083@example.com,Belo Horizonte,2026-01-08
+1084,Cliente 1084,299434489,cliente1084@example.com,Curitiba,2026-05-05
+1085,Cliente 1085,508099975,cliente1085@example.com,Brasilia,2026-07-01
+1086,Cliente 1086,764233758,cliente1086@example.com,Rio de Janeiro,2025-10-05
+1087,Cliente 1087,865694462,cliente1087@example.com,Brasilia,2025-07-13
+1088,Cliente 1088,387732777,cliente1088@example.com,Sao Paulo,2025-12-12
+1089,Cliente 1089,864157523,cliente1089@example.com,Sao Paulo,2026-06-14
+1090,Cliente 1090,518353415,cliente1090@example.com,Rio de Janeiro,2025-12-02
+1091,Cliente 1091,214408183,cliente1091@example.com,Brasilia,2025-06-03
+1092,Cliente 1092,430999662,cliente1092@example.com,Belo Horizonte,2025-12-02
+1093,Cliente 1093,917489574,cliente1093@example.com,Rio de Janeiro,2025-07-23
+1094,Cliente 1094,242278314,cliente1094@example.com,Brasilia,2025-09-04
+1095,Cliente 1095,562760731,cliente1095@example.com,Belo Horizonte,2026-03-13
+1096,Cliente 1096,695647539,cliente1096@example.com,Curitiba,2025-12-26
+1097,Cliente 1097,210909937,cliente1097@example.com,Brasilia,2025-07-16
+1098,Cliente 1098,480012570,cliente1098@example.com,Curitiba,2025-07-18
+1099,Cliente 1099,740942859,cliente1099@example.com,Curitiba,2025-11-14
+1100,Cliente 1100,513646070,cliente1100@example.com,Brasilia,2025-10-28
+1101,Cliente 1101,544325176,cliente1101@example.com,Belo Horizonte,2026-07-04
+1102,Cliente 1102,190945411,cliente1102@example.com,Curitiba,2025-10-03
+1103,Cliente 1103,714137833,cliente1103@example.com,Curitiba,2025-08-26
+1104,Cliente 1104,835852444,cliente1104@example.com,Belo Horizonte,2025-08-26
+1105,Cliente 1105,249078381,cliente1105@example.com,Rio de Janeiro,2025-11-02
+1106,Cliente 1106,388199600,cliente1106@example.com,Belo Horizonte,2025-08-14
+1107,Cliente 1107,167932588,cliente1107@example.com,Sao Paulo,2026-01-09
+1108,Cliente 1108,396311802,cliente1108@example.com,Belo Horizonte,2025-11-01
+1109,Cliente 1109,619939412,cliente1109@example.com,Brasilia,2025-12-02
+1110,Cliente 1110,370260533,cliente1110@example.com,Sao Paulo,2026-06-05
+1111,Cliente 1111,771124810,cliente1111@example.com,Belo Horizonte,2026-04-01
+1112,Cliente 1112,762143074,cliente1112@example.com,Sao Paulo,2026-01-21
+1113,Cliente 1113,214860711,cliente1113@example.com,Sao Paulo,2025-11-03
+1114,Cliente 1114,107266407,cliente1114@example.com,Belo Horizonte,2025-11-18
+1115,Cliente 1115,765926290,cliente1115@example.com,Belo Horizonte,2025-11-16
+1116,Cliente 1116,572685761,cliente1116@example.com,Rio de Janeiro,2026-01-07
+1117,Cliente 1117,975610118,cliente1117@example.com,Curitiba,2025-08-09
+1118,Cliente 1118,422589929,cliente1118@example.com,Rio de Janeiro,2026-04-05
+1119,Cliente 1119,846564420,cliente1119@example.com,Sao Paulo,2026-02-01
+1120,Cliente 1120,437351729,cliente1120@example.com,Sao Paulo,2025-12-21
+1121,Cliente 1121,442671456,cliente1121@example.com,Rio de Janeiro,2026-06-12
+1122,Cliente 1122,846205223,cliente1122@example.com,Belo Horizonte,2026-03-22
+1123,Cliente 1123,939638591,cliente1123@example.com,Sao Paulo,2025-11-14
+1124,Cliente 1124,503786306,cliente1124@example.com,Rio de Janeiro,2025-12-19
+1125,Cliente 1125,491932454,cliente1125@example.com,Brasilia,2026-03-16
+1126,Cliente 1126,314533665,cliente1126@example.com,Curitiba,2026-03-07
+1127,Cliente 1127,293195372,cliente1127@example.com,Curitiba,2025-06-14
+1128,Cliente 1128,880839406,cliente1128@example.com,Belo Horizonte,2026-05-29
+1129,Cliente 1129,325108249,cliente1129@example.com,Belo Horizonte,2025-10-28
+1130,Cliente 1130,992582047,cliente1130@example.com,Brasilia,2025-12-27
+1131,Cliente 1131,822604249,cliente1131@example.com,Belo Horizonte,2025-08-11
+1132,Cliente 1132,780039397,cliente1132@example.com,Rio de Janeiro,2025-10-02
+1133,Cliente 1133,371314895,cliente1133@example.com,Sao Paulo,2026-06-02
+1134,Cliente 1134,554330180,cliente1134@example.com,Belo Horizonte,2025-07-08
+1135,Cliente 1135,582181718,cliente1135@example.com,Curitiba,2026-02-01
+1136,Cliente 1136,725179752,cliente1136@example.com,Belo Horizonte,2026-03-01
+1137,Cliente 1137,643971182,cliente1137@example.com,Belo Horizonte,2026-03-06
+1138,Cliente 1138,139476288,cliente1138@example.com,Rio de Janeiro,2026-05-26
+1139,Cliente 1139,972197233,cliente1139@example.com,Curitiba,2026-04-01
+1140,Cliente 1140,785240944,cliente1140@example.com,Brasilia,2025-07-26
+1141,Cliente 1141,925658123,cliente1141@example.com,Sao Paulo,2026-05-03
+1142,Cliente 1142,813709631,cliente1142@example.com,Rio de Janeiro,2025-08-25
+1143,Cliente 1143,794710793,cliente1143@example.com,Curitiba,2025-06-23
+1144,Cliente 1144,704753177,cliente1144@example.com,Belo Horizonte,2026-06-21
+1145,Cliente 1145,456049246,cliente1145@example.com,Belo Horizonte,2025-07-25
+1146,Cliente 1146,111325589,cliente1146@example.com,Brasilia,2025-10-11
+1147,Cliente 1147,338371847,cliente1147@example.com,Curitiba,2026-06-18
+1148,Cliente 1148,657054862,cliente1148@example.com,Curitiba,2026-03-25
+1149,Cliente 1149,838374035,cliente1149@example.com,Curitiba,2025-09-22
+1150,Cliente 1150,578651079,cliente1150@example.com,Rio de Janeiro,2025-12-18
+1151,Cliente 1151,597210335,cliente1151@example.com,Curitiba,2026-05-20
+1152,Cliente 1152,637371044,cliente1152@example.com,Sao Paulo,2025-11-24
+1153,Cliente 1153,126373949,cliente1153@example.com,Belo Horizonte,2025-07-24
+1154,Cliente 1154,417217932,cliente1154@example.com,Belo Horizonte,2025-07-14
+1155,Cliente 1155,224628497,cliente1155@example.com,Sao Paulo,2025-11-26
+1156,Cliente 1156,434889710,cliente1156@example.com,Rio de Janeiro,2026-01-20
+1157,Cliente 1157,942103498,cliente1157@example.com,Sao Paulo,2026-02-22
+1158,Cliente 1158,618537844,cliente1158@example.com,Rio de Janeiro,2026-01-30
+1159,Cliente 1159,204821934,cliente1159@example.com,Belo Horizonte,2026-06-05
+1160,Cliente 1160,848143863,cliente1160@example.com,Belo Horizonte,2025-11-11
+1161,Cliente 1161,172127903,cliente1161@example.com,Rio de Janeiro,2025-06-23
+1162,Cliente 1162,969930526,cliente1162@example.com,Brasilia,2025-06-12
+1163,Cliente 1163,468377143,cliente1163@example.com,Brasilia,2026-05-13
+1164,Cliente 1164,959047280,cliente1164@example.com,Sao Paulo,2026-06-15
+1165,Cliente 1165,361899532,cliente1165@example.com,Curitiba,2025-08-29
+1166,Cliente 1166,692609167,cliente1166@example.com,Sao Paulo,2025-11-17
+1167,Cliente 1167,701133236,cliente1167@example.com,Belo Horizonte,2026-01-23
+1168,Cliente 1168,348952994,cliente1168@example.com,Belo Horizonte,2026-04-19
+1169,Cliente 1169,298053584,cliente1169@example.com,Sao Paulo,2026-04-24
+1170,Cliente 1170,805778992,cliente1170@example.com,Belo Horizonte,2025-12-20
+1171,Cliente 1171,131344962,cliente1171@example.com,Curitiba,2025-09-10
+1172,Cliente 1172,582727494,cliente1172@example.com,Curitiba,2026-01-06
+1173,Cliente 1173,517509245,cliente1173@example.com,Brasilia,2026-05-27
+1174,Cliente 1174,330635563,cliente1174@example.com,Sao Paulo,2025-10-21
+1175,Cliente 1175,907803348,cliente1175@example.com,Brasilia,2026-03-23
+1176,Cliente 1176,209255425,cliente1176@example.com,Curitiba,2025-09-04
+1177,Cliente 1177,492767278,cliente1177@example.com,Rio de Janeiro,2025-09-09
+1178,Cliente 1178,591291025,cliente1178@example.com,Brasilia,2025-10-13
+1179,Cliente 1179,820160169,cliente1179@example.com,Belo Horizonte,2026-02-26
+1180,Cliente 1180,786237617,cliente1180@example.com,Rio de Janeiro,2026-04-02
+1181,Cliente 1181,517298229,cliente1181@example.com,Curitiba,2025-12-18
+1182,Cliente 1182,730291513,cliente1182@example.com,Brasilia,2025-11-26
+1183,Cliente 1183,477940931,cliente1183@example.com,Belo Horizonte,2026-04-13
+1184,Cliente 1184,285250002,cliente1184@example.com,Rio de Janeiro,2026-04-11
+1185,Cliente 1185,733688460,cliente1185@example.com,Brasilia,2026-05-11
+1186,Cliente 1186,243825321,cliente1186@example.com,Rio de Janeiro,2025-07-31
+1187,Cliente 1187,356165519,cliente1187@example.com,Rio de Janeiro,2025-07-30
+1188,Cliente 1188,296542559,cliente1188@example.com,Rio de Janeiro,2026-05-22
+1189,Cliente 1189,251782582,cliente1189@example.com,Curitiba,2025-12-16
+1190,Cliente 1190,549080818,cliente1190@example.com,Curitiba,2025-08-10
+1191,Cliente 1191,717193289,cliente1191@example.com,Belo Horizonte,2026-01-03
+1192,Cliente 1192,299451515,cliente1192@example.com,Belo Horizonte,2026-04-22
+1193,Cliente 1193,677006598,cliente1193@example.com,Sao Paulo,2026-03-12
+1194,Cliente 1194,279170491,cliente1194@example.com,Belo Horizonte,2025-10-26
+1195,Cliente 1195,250642261,cliente1195@example.com,Sao Paulo,2025-11-09
+1196,Cliente 1196,584258607,cliente1196@example.com,Curitiba,2025-06-28
+1197,Cliente 1197,485515372,cliente1197@example.com,Brasilia,2026-02-04
+1198,Cliente 1198,246603034,cliente1198@example.com,Sao Paulo,2025-12-14
+1199,Cliente 1199,702994164,cliente1199@example.com,Curitiba,2026-05-01
+1200,Cliente 1200,631469831,cliente1200@example.com,Belo Horizonte,2026-05-17
