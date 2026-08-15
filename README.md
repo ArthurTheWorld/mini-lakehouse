@@ -1,6 +1,6 @@
 # Mini Medallion ELT
 
-Pipeline local (Python + pandas) que pratica os conceitos e trade-offs do roteiro da entrevista com gestor (Stefanini Eng. de Dados). Sem Docker, sem Spark — roda em qualquer lugar.
+Pipeline local (Python + pandas) que pratica os conceitos e trade-offs para entrevista. Sem Docker, sem Spark  roda em qualquer lugar.
 
 ## Resultados reais (run verificado)
 
